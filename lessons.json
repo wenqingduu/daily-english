@@ -886,5 +886,99 @@
         ]
       }
     ]
+  },
+  {
+    "day": 11,
+    "date": "2026-11-30",
+    "topic_en": "Learning New Skills",
+    "topic_zh": "学习新技能",
+    "question_en": "How do you keep yourself motivated when you're learning something new?",
+    "question_zh": "学习新事物时，你如何让自己保持动力？",
+    "options": [
+      {
+        "title_en": "Small Steps",
+        "title_zh": "循序渐进",
+        "answer_en": "I try to break things down into manageable steps. If I set my sights too high at the beginning, I tend to get overwhelmed. I'd rather spend twenty minutes practicing every day than cram everything into one weekend. Seeing myself make progress, however small, keeps me going.",
+        "answer_zh": "我会尽量把事情拆分成容易完成的小步骤。如果一开始就把目标定得太高，我往往会觉得难以应付。我宁愿每天练习二十分钟，也不愿把所有学习任务都塞进一个周末。看到自己取得进步，无论多小，都能让我坚持下去。",
+        "notes": [
+          {
+            "term": "break things down into manageable steps",
+            "explanation_zh": "break A down into B 表示把 A 拆分成 B；manageable 表示能够应付或处理的。"
+          },
+          {
+            "term": "set my sights too high",
+            "explanation_zh": "set one's sights on something 表示把某事作为目标；set one's sights too high 表示目标定得过高。"
+          },
+          {
+            "term": "get overwhelmed",
+            "explanation_zh": "get + 过去分词或形容词表示进入某种状态；overwhelmed 表示因事情太多或太难而感到不知所措。"
+          },
+          {
+            "term": "I'd rather ... than ...",
+            "explanation_zh": "表示宁愿做前者也不愿做后者，两边使用动词原形；cram ... into ... 表示把大量事情硬塞进有限的时间或空间。"
+          },
+          {
+            "term": "however small",
+            "explanation_zh": "表示无论多么小，可理解为 however small that progress may be；keep someone going 表示让某人继续坚持。"
+          }
+        ]
+      },
+      {
+        "title_en": "Learning by Doing",
+        "title_zh": "在实践中学习",
+        "answer_en": "I find it much easier to stay interested when I put what I've learned into practice. There's only so much you can learn from watching tutorials. Whenever I get stuck, I try to work out what went wrong instead of looking up the answer straight away. It takes longer, but the lesson tends to stick.",
+        "answer_zh": "我发现，把学到的东西付诸实践时，更容易保持兴趣。仅靠观看教程能学到的东西毕竟有限。每当遇到困难，我会尽量弄清楚哪里出了问题，而不是马上查答案。这样虽然更耗时，但学到的东西往往记得更牢。",
+        "notes": [
+          {
+            "term": "put what I've learned into practice",
+            "explanation_zh": "put something into practice 表示将某事付诸实践；what I've learned 是名词性从句，表示我学到的东西。"
+          },
+          {
+            "term": "There's only so much you can learn",
+            "explanation_zh": "only so much 表示数量或程度有限；you can learn 修饰 so much，省略了关系代词 that。"
+          },
+          {
+            "term": "whenever I get stuck",
+            "explanation_zh": "whenever 表示每当，引导时间状语从句；get stuck 表示卡住、遇到难以解决的问题。"
+          },
+          {
+            "term": "work out what went wrong",
+            "explanation_zh": "work out 在这里表示弄明白；what went wrong 是宾语从句，what 作从句主语。"
+          },
+          {
+            "term": "the lesson tends to stick",
+            "explanation_zh": "tend to do 表示往往会做某事；stick 在这里表示知识或经验留在记忆中。"
+          }
+        ]
+      },
+      {
+        "title_en": "Being Patient with Myself",
+        "title_zh": "对自己保持耐心",
+        "answer_en": "I've come to realize that progress isn't always obvious. Some days I feel as though I'm not getting anywhere, but that doesn't necessarily mean I'm doing something wrong. I try to remind myself how far I've come rather than dwell on what I still can't do. Taking a day off when I need one helps me come back refreshed.",
+        "answer_zh": "我逐渐意识到，进步并不总是显而易见。有些时候，我感觉自己毫无进展，但这并不一定意味着我的方法有问题。我会提醒自己已经走了多远，而不是反复纠结于自己还不会做的事情。需要休息时就休息一天，能让我恢复精神后再继续。",
+        "notes": [
+          {
+            "term": "I've come to realize",
+            "explanation_zh": "come to realize 表示逐渐意识到；现在完成时强调这一认识逐渐形成，并影响现在的想法。"
+          },
+          {
+            "term": "as though I'm not getting anywhere",
+            "explanation_zh": "as though 表示仿佛、好像；not get anywhere 在这里表示毫无进展。"
+          },
+          {
+            "term": "doesn't necessarily mean",
+            "explanation_zh": "not necessarily 表示不一定，并非完全否定；mean 后面接省略 that 的宾语从句。"
+          },
+          {
+            "term": "how far I've come",
+            "explanation_zh": "how far 引导宾语从句，这里不是实际距离，而是已经取得的进步；dwell on 表示反复想着某事，常用于负面事情。"
+          },
+          {
+            "term": "come back refreshed",
+            "explanation_zh": "refreshed 是形容词，描述主语回来时恢复精神的状态；when I need one 中的 one 指代 a day off。"
+          }
+        ]
+      }
+    ]
   }
 ]
