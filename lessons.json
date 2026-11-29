@@ -792,5 +792,99 @@
         ]
       }
     ]
+  },
+  {
+    "day": 10,
+    "date": "2026-11-29",
+    "topic_en": "Travel & Exploring New Places",
+    "topic_zh": "旅行与探索新地方",
+    "question_en": "When you travel somewhere new, do you prefer to plan everything in advance or see where the day takes you?",
+    "question_zh": "去一个陌生的地方旅行时，你更喜欢提前安排好一切，还是随心探索？",
+    "options": [
+      {
+        "title_en": "Planning Ahead",
+        "title_zh": "提前规划",
+        "answer_en": "I like to have a rough itinerary in place before I leave. I usually look up how to get around and book accommodation ahead of time. Having the basics sorted out gives me peace of mind. That way, I can focus on enjoying the trip instead of worrying about where to go next.",
+        "answer_zh": "出发前，我喜欢先制定一个大致的行程。我通常会查好当地的交通方式，并提前预订住宿。把基本事项安排妥当能让我安心。这样，我就可以专心享受旅行，而不用担心接下来去哪儿。",
+        "notes": [
+          {
+            "term": "have a rough itinerary in place",
+            "explanation_zh": "rough 表示大致的；have something in place 表示已经安排或准备好某事。"
+          },
+          {
+            "term": "how to get around",
+            "explanation_zh": "how + 不定式构成疑问词短语，作 look up 的宾语；get around 指在当地出行。"
+          },
+          {
+            "term": "ahead of time",
+            "explanation_zh": "表示提前，常用于预订或准备。"
+          },
+          {
+            "term": "Having the basics sorted out",
+            "explanation_zh": "整个动名词短语作主语；have + 宾语 + 过去分词表示让某事处于处理妥当的状态。"
+          },
+          {
+            "term": "give me peace of mind",
+            "explanation_zh": "表示让我安心；that way 表示这样一来。"
+          }
+        ]
+      },
+      {
+        "title_en": "Going with the Flow",
+        "title_zh": "随心探索",
+        "answer_en": "I'm more of a spontaneous traveler. Some of my favorite travel memories come from wandering around without a particular destination in mind. I might stumble across a little café or strike up a conversation with a local. To me, that's part of what makes traveling so rewarding.",
+        "answer_zh": "我更偏向随性旅行。我最喜欢的一些旅行回忆来自漫无目的地四处闲逛。我可能会偶然发现一家小咖啡馆，或者和当地人聊起来。对我来说，这正是旅行让人觉得如此有收获的部分原因。",
+        "notes": [
+          {
+            "term": "I'm more of a ...",
+            "explanation_zh": "表示我更偏向某一类人或事物，是自然的口语自我描述。"
+          },
+          {
+            "term": "without a particular destination in mind",
+            "explanation_zh": "in mind 表示心里想着；without 表示没有某种条件或状态。"
+          },
+          {
+            "term": "stumble across",
+            "explanation_zh": "表示偶然发现或碰到，并非刻意寻找。"
+          },
+          {
+            "term": "strike up a conversation with",
+            "explanation_zh": "表示主动与某人攀谈；strike up 常与 conversation 或 friendship 搭配。"
+          },
+          {
+            "term": "what makes traveling so rewarding",
+            "explanation_zh": "what 引导名词性从句；make + 宾语 + 形容词表示使某事具有某种性质。"
+          }
+        ]
+      },
+      {
+        "title_en": "Leaving Room for Surprises",
+        "title_zh": "给惊喜留出空间",
+        "answer_en": "I try not to pack too much into a single day. I'll usually pick one or two places that I really want to visit and leave the rest of the day open. If I happen to find somewhere interesting, I can spend longer there without falling behind schedule. I think a good trip is less about ticking places off a list and more about enjoying the experience.",
+        "answer_zh": "我尽量不把一天的行程安排得太满。我通常会选一两个真正想去的地方，其余时间保持灵活。如果碰巧发现有趣的地方，我就可以在那里多待一会儿，而不用担心赶不上行程。我觉得好的旅行与其说是逐个打卡景点，不如说是享受整个体验。",
+        "notes": [
+          {
+            "term": "pack too much into a single day",
+            "explanation_zh": "pack ... into ... 表示把很多活动或事情塞进有限的时间或空间。"
+          },
+          {
+            "term": "leave the rest of the day open",
+            "explanation_zh": "leave + 宾语 + 形容词表示让某物保持某种状态；open 在这里指未安排。"
+          },
+          {
+            "term": "happen to find",
+            "explanation_zh": "happen to do 表示碰巧做某事。"
+          },
+          {
+            "term": "fall behind schedule",
+            "explanation_zh": "表示落后于计划进度；without 后接动名词 falling。"
+          },
+          {
+            "term": "less about ... and more about ...",
+            "explanation_zh": "表示与其说重点在于前者，不如说在于后者；tick ... off a list 表示完成清单中的事项并勾掉。"
+          }
+        ]
+      }
+    ]
   }
 ]
