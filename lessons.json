@@ -980,5 +980,103 @@
         ]
       }
     ]
+  },
+  {
+    "day": 12,
+    "date": "2026-12-01",
+    "topic_en": "Dealing with Unexpected Changes",
+    "topic_zh": "应对突发变化",
+    "question_en": "How do you react when things don't go according to plan?",
+    "question_zh": "当事情没有按计划发展时，你通常会怎么应对？",
+    "options": [
+      {
+        "title_en": "Staying Calm",
+        "title_zh": "保持冷静",
+        "answer_en": "My first instinct is to get a little frustrated, especially if I've put a lot of effort into making plans. But I try not to let one setback ruin the rest of my day. I take a moment to figure out what's still within my control and go from there.",
+        "answer_zh": "我的第一反应是有点沮丧，尤其是当我花了很多精力制定计划时。但我尽量不让一次挫折毁掉接下来的一整天。我会花一点时间弄清楚哪些事情仍在我的掌控之中，再以此为出发点继续处理。",
+        "notes": [
+          {
+            "term": "My first instinct is to do",
+            "explanation_zh": "表示我的第一反应是做某事；不定式作表语。"
+          },
+          {
+            "term": "put a lot of effort into making plans",
+            "explanation_zh": "put effort into doing 表示投入精力做某事；into 是介词。"
+          },
+          {
+            "term": "let one setback ruin the rest of my day",
+            "explanation_zh": "let + 宾语 + 动词原形；setback 表示挫折，the rest of 表示剩余部分。"
+          },
+          {
+            "term": "what's still within my control",
+            "explanation_zh": "what 引导 figure out 的宾语从句；within my control 表示在我的掌控范围内。"
+          },
+          {
+            "term": "go from there",
+            "explanation_zh": "表示以当前情况为出发点，继续采取行动。"
+          }
+        ]
+      },
+      {
+        "title_en": "Having a Backup Plan",
+        "title_zh": "准备备用方案",
+        "answer_en": "I like to have something to fall back on in case my original plans fall through. For instance, if an outdoor activity gets called off because of the rain, I'll look for something to do indoors. I'd rather make the most of the situation than spend the whole afternoon complaining about it.",
+        "answer_zh": "我喜欢准备一个备用方案，以防原来的计划落空。例如，如果户外活动因为下雨而取消，我就会找一些室内活动。我宁愿充分利用现有条件，也不愿整个下午都在抱怨。",
+        "notes": [
+          {
+            "term": "have something to fall back on",
+            "explanation_zh": "fall back on 表示在原方案不可行时依靠备用资源；不定式修饰 something。"
+          },
+          {
+            "term": "in case my original plans fall through",
+            "explanation_zh": "in case 表示以防；fall through 表示计划未能实现。"
+          },
+          {
+            "term": "gets called off",
+            "explanation_zh": "get + 过去分词构成被动表达；call off 表示取消。"
+          },
+          {
+            "term": "something to do indoors",
+            "explanation_zh": "不定式 to do 修饰 something；indoors 是副词，表示在室内。"
+          },
+          {
+            "term": "make the most of the situation",
+            "explanation_zh": "表示充分利用当前条件；would rather do A than do B 表示宁愿做 A 而不做 B。"
+          }
+        ]
+      },
+      {
+        "title_en": "Embracing the Unexpected",
+        "title_zh": "接受意外变化",
+        "answer_en": "I've learned to take things as they come. Not everything is going to work out the way I want it to, and that's okay. Some of the best experiences I've had came about because something didn't go as planned. As long as I keep an open mind, a change of plans might turn out to be a good thing.",
+        "answer_zh": "我已经学会了遇到什么就应对什么。并不是所有事情都会按照我希望的方式发展，这也没关系。我经历过的一些最美好的事情，恰恰是因为原计划没有实现才发生的。只要我保持开放的心态，计划的改变最终也可能是一件好事。",
+        "notes": [
+          {
+            "term": "take things as they come",
+            "explanation_zh": "表示顺其自然，遇到什么就应对什么；as 引导方式状语从句。"
+          },
+          {
+            "term": "Not everything is going to work out",
+            "explanation_zh": "not everything 表示部分否定，并非所有事情；work out 表示事情顺利发展。"
+          },
+          {
+            "term": "the way I want it to",
+            "explanation_zh": "表示我希望的方式；to 后省略前文的 work out，避免重复。"
+          },
+          {
+            "term": "came about",
+            "explanation_zh": "come about 表示发生、产生；I've had 是修饰 experiences 的定语从句，省略关系代词。"
+          },
+          {
+            "term": "keep an open mind",
+            "explanation_zh": "表示保持开放的心态；as long as 引导条件状语从句。"
+          },
+          {
+            "term": "turn out to be",
+            "explanation_zh": "表示结果证明是、最终发现是。"
+          }
+        ]
+      }
+    ]
   }
 ]
