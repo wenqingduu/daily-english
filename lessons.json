@@ -1078,5 +1078,103 @@
         ]
       }
     ]
+  },
+  {
+    "day": 13,
+    "date": "2026-12-02",
+    "topic_en": "Eating Out & Trying New Food",
+    "topic_zh": "外出就餐与尝试新美食",
+    "question_en": "When you eat out, do you tend to order something familiar or try something new?",
+    "question_zh": "外出就餐时，你倾向于点熟悉的菜，还是尝试新菜品？",
+    "options": [
+      {
+        "title_en": "Sticking to My Favorites",
+        "title_zh": "选择自己喜欢的菜",
+        "answer_en": "I tend to stick to dishes I know I'll enjoy. If I'm spending money on a meal, I'd rather not take a chance on something I might not like. That said, I'm happy to try a bite of whatever my friends order. It gives me a chance to branch out without committing to a whole dish.",
+        "answer_zh": "我通常会选择自己知道会喜欢的菜。如果要花钱吃一顿饭，我不太愿意冒险点可能不喜欢的东西。不过，我很乐意尝一口朋友点的菜。这样我就有机会尝试新口味，而不必自己点一整份。",
+        "notes": [
+          {
+            "term": "stick to dishes I know I'll enjoy",
+            "explanation_zh": "stick to 表示坚持选择；I know I'll enjoy 是修饰 dishes 的定语从句，省略了关系代词。"
+          },
+          {
+            "term": "take a chance on",
+            "explanation_zh": "表示冒险尝试某事，接受结果可能不如预期。"
+          },
+          {
+            "term": "That said",
+            "explanation_zh": "表示话虽如此，用于补充与前文有所转折的观点。"
+          },
+          {
+            "term": "whatever my friends order",
+            "explanation_zh": "whatever 引导名词性从句，表示朋友点的任何东西，作 of 的宾语。"
+          },
+          {
+            "term": "branch out without committing to",
+            "explanation_zh": "branch out 表示拓展尝试范围；without 后接动名词，commit to 在这里表示确定选择。"
+          }
+        ]
+      },
+      {
+        "title_en": "Exploring New Flavors",
+        "title_zh": "探索新口味",
+        "answer_en": "I'm always up for trying something different, especially when I'm visiting a new city. I usually ask the staff what they'd recommend rather than go for the most familiar item on the menu. Even if a dish isn't quite to my taste, I rarely regret giving it a go. That's how I've discovered some of my favorite foods.",
+        "answer_zh": "我总是乐意尝试不同的食物，尤其是去一座新城市时。我通常会问店员推荐什么，而不是选择菜单上最熟悉的菜。即使某道菜不太合我的口味，我也很少后悔尝试过它。我就是这样发现了一些自己最喜欢的食物。",
+        "notes": [
+          {
+            "term": "be up for trying",
+            "explanation_zh": "be up for doing 表示愿意或有兴趣做某事，常用于非正式交流。"
+          },
+          {
+            "term": "what they'd recommend",
+            "explanation_zh": "what 引导 ask 后的宾语从句；they'd 是 they would 的缩写，语气较委婉。"
+          },
+          {
+            "term": "go for",
+            "explanation_zh": "在点餐语境中表示选择某个菜品，例如 I'll go for the soup."
+          },
+          {
+            "term": "not quite to my taste",
+            "explanation_zh": "表示不太合我的口味；not quite 使否定语气更加委婉。"
+          },
+          {
+            "term": "regret giving it a go",
+            "explanation_zh": "regret doing 表示后悔做过某事；give it a go 表示试一试。"
+          }
+        ]
+      },
+      {
+        "title_en": "Sharing a Bit of Everything",
+        "title_zh": "分享不同菜品",
+        "answer_en": "It depends on who I'm eating with. When I'm out with a group of friends, we usually order a few dishes to share so that everyone gets to try a bit of everything. If there's something we can't make up our minds about, we'll ask whether it's a house specialty. Sharing food makes eating out feel more like an occasion.",
+        "answer_zh": "这取决于我和谁一起吃饭。和一群朋友外出就餐时，我们通常会点几道菜一起分享，这样每个人都能尝到不同的食物。如果有一道菜让我们拿不定主意，我们就会问问它是不是店里的招牌菜。分享美食让外出就餐更有仪式感。",
+        "notes": [
+          {
+            "term": "It depends on who I'm eating with",
+            "explanation_zh": "depend on 表示取决于；who I'm eating with 是宾语从句，使用陈述语序。"
+          },
+          {
+            "term": "so that everyone gets to try",
+            "explanation_zh": "so that 引导目的状语从句；get to do 表示有机会做某事。"
+          },
+          {
+            "term": "a bit of everything",
+            "explanation_zh": "表示各种东西都来一点，适用于分享食物或描述多样化体验。"
+          },
+          {
+            "term": "make up our minds about",
+            "explanation_zh": "make up one's mind 表示下定决心；about 后接决定所涉及的事项。"
+          },
+          {
+            "term": "whether it's a house specialty",
+            "explanation_zh": "whether 引导宾语从句，表示是否；house specialty 指餐厅的招牌菜。"
+          },
+          {
+            "term": "feel more like an occasion",
+            "explanation_zh": "feel like 在这里表示给人某种感觉；occasion 指值得特别对待的场合。"
+          }
+        ]
+      }
+    ]
   }
 ]
