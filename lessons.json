@@ -1176,5 +1176,107 @@
         ]
       }
     ]
+  },
+  {
+    "day": 14,
+    "date": "2026-12-03",
+    "topic_en": "Keeping Your Home Tidy",
+    "topic_zh": "保持居住环境整洁",
+    "question_en": "How do you keep your living space tidy when you have a busy week?",
+    "question_zh": "一周很忙的时候，你是如何保持居住环境整洁的？",
+    "options": [
+      {
+        "title_en": "A Little Every Day",
+        "title_zh": "每天收拾一点",
+        "answer_en": "I try to tidy up as I go rather than leave everything until the weekend. Whenever I finish using something, I put it back where it belongs. It only takes a few minutes, but it keeps things from piling up. I've found that a tidy room makes it much easier to concentrate.",
+        "answer_zh": "我尽量随手收拾，而不是把所有事情留到周末。每当用完一样东西，我就把它放回原处。这只需要几分钟，却能防止东西越堆越多。我发现整洁的房间让我更容易集中注意力。",
+        "notes": [
+          {
+            "term": "tidy up as I go",
+            "explanation_zh": "tidy up 表示收拾整理；as I go 表示在做事的过程中随手进行，as 引导时间状语从句。"
+          },
+          {
+            "term": "finish using something",
+            "explanation_zh": "finish 后接动名词，表示完成某个动作，而不是接 to do。"
+          },
+          {
+            "term": "where it belongs",
+            "explanation_zh": "where 引导地点状语从句；belong 在这里表示某物应该放在某处。"
+          },
+          {
+            "term": "keep things from piling up",
+            "explanation_zh": "keep A from doing 表示阻止 A 做某事；pile up 表示逐渐堆积。"
+          },
+          {
+            "term": "makes it much easier to concentrate",
+            "explanation_zh": "make + it + 形容词 + 不定式，it 是形式宾语；much 修饰比较级 easier，表示容易得多。"
+          }
+        ]
+      },
+      {
+        "title_en": "A Weekly Reset",
+        "title_zh": "每周集中整理",
+        "answer_en": "I don't always manage to keep my place spotless during the week, so I set aside some time on Sunday to catch up on chores. I start with whatever needs the most attention and work my way through the rest. Once everything is in order, I feel ready to take on the week ahead.",
+        "answer_zh": "工作日我不一定能把住处保持得一尘不染，所以我会在周日留出一些时间补做家务。我先处理最需要关注的事情，再逐步完成剩下的任务。一切井井有条之后，我就觉得自己准备好迎接新的一周了。",
+        "notes": [
+          {
+            "term": "don't always manage to",
+            "explanation_zh": "not always 表示并非总是；manage to do 表示设法成功做成某事。"
+          },
+          {
+            "term": "keep my place spotless",
+            "explanation_zh": "keep + 宾语 + 形容词表示使某物保持某种状态；spotless 表示一尘不染，my place 在口语中指自己的住处。"
+          },
+          {
+            "term": "catch up on chores",
+            "explanation_zh": "catch up on 表示补做之前积压的事情；chores 指日常家务。"
+          },
+          {
+            "term": "whatever needs the most attention",
+            "explanation_zh": "whatever 引导名词性从句，整体作 with 的宾语，表示任何最需要处理的事情。"
+          },
+          {
+            "term": "work my way through the rest",
+            "explanation_zh": "work one's way through 表示逐步完成一系列任务；the rest 指剩余部分。"
+          },
+          {
+            "term": "take on the week ahead",
+            "explanation_zh": "take on 表示接受或应对挑战；the week ahead 指即将到来的一周。"
+          }
+        ]
+      },
+      {
+        "title_en": "Keeping Things Simple",
+        "title_zh": "简化生活",
+        "answer_en": "I've been trying to cut back on the amount of stuff I own. The fewer things I have lying around, the less time I spend cleaning. If I come across something I haven't used in months, I ask myself whether it's worth keeping. I'm not aiming for a perfect home; I just want a space that's easy to live in.",
+        "answer_zh": "我一直在努力减少自己拥有的物品。随处摆放的东西越少，我花在清洁上的时间就越少。如果碰到几个月没用过的东西，我就问自己是否值得留下。我并不追求完美的家，只想拥有一个住起来轻松舒适的空间。",
+        "notes": [
+          {
+            "term": "I've been trying to cut back on",
+            "explanation_zh": "现在完成进行时强调持续至今的努力；cut back on 表示减少某物的数量或使用量。"
+          },
+          {
+            "term": "the fewer ..., the less ...",
+            "explanation_zh": "the + 比较级，the + 比较级表示越……就越……；fewer 修饰可数名词 things，less 修饰不可数名词 time。"
+          },
+          {
+            "term": "have lying around",
+            "explanation_zh": "have + 宾语 + 现在分词描述某物所处的状态；lie around 表示随意放置。"
+          },
+          {
+            "term": "something I haven't used in months",
+            "explanation_zh": "I haven't used in months 是省略关系代词的定语从句；现在完成时表示截至目前已有数月未使用。"
+          },
+          {
+            "term": "whether it's worth keeping",
+            "explanation_zh": "whether 引导宾语从句，表示是否；be worth doing 表示值得做某事。"
+          },
+          {
+            "term": "a space that's easy to live in",
+            "explanation_zh": "that 引导定语从句；easy to live in 中的 in 不能省略，因为 live in a space 表示居住在某个空间里。"
+          }
+        ]
+      }
+    ]
   }
 ]
