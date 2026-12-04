@@ -1278,5 +1278,107 @@
         ]
       }
     ]
+  },
+  {
+    "day": 15,
+    "date": "2026-12-04",
+    "topic_en": "Sleep & Evening Routines",
+    "topic_zh": "睡眠与晚间习惯",
+    "question_en": "What do you usually do to wind down before going to bed?",
+    "question_zh": "睡觉前，你通常会做些什么来放松自己？",
+    "options": [
+      {
+        "title_en": "Switching Off",
+        "title_zh": "放下工作，放松身心",
+        "answer_en": "I try to give myself an hour to wind down before bed. If I've had a hectic day, it takes me a while to switch off. I usually put my laptop away and read a few pages of a book. By the time I turn out the lights, I feel much more relaxed.",
+        "answer_zh": "我尽量在睡前给自己留一个小时放松。如果一天过得特别忙乱，我需要一段时间才能放下工作、放松下来。我通常会收起电脑，读几页书。等到关灯时，我已经放松多了。",
+        "notes": [
+          {
+            "term": "wind down",
+            "explanation_zh": "表示逐渐放松，从忙碌状态过渡到休息状态。例：I need some time to wind down after work. 下班后我需要一点时间放松。"
+          },
+          {
+            "term": "If I've had a hectic day",
+            "explanation_zh": "if 引导条件状语从句；现在完成时强调白天的经历对当前状态的影响。hectic 表示忙乱的。"
+          },
+          {
+            "term": "it takes me a while to switch off",
+            "explanation_zh": "It takes + 人 + 时间 + to do 表示某人做某事需要多长时间；switch off 在这里指停止想着工作或烦心事。"
+          },
+          {
+            "term": "put my laptop away",
+            "explanation_zh": "put away 表示把东西收起来；若宾语是代词，要放在中间，如 put it away。"
+          },
+          {
+            "term": "by the time I turn out the lights",
+            "explanation_zh": "by the time 引导时间状语从句，表示到某个时间点时；turn out the lights 表示关灯。"
+          }
+        ]
+      },
+      {
+        "title_en": "Getting Tomorrow Ready",
+        "title_zh": "提前为明天做准备",
+        "answer_en": "I sleep better when I know what I've got coming up the next day. Before I go to bed, I jot down anything I need to remember and lay out the clothes I'm going to wear. That way, I don't end up lying awake worrying about what I might have forgotten. It's a small routine that makes a big difference.",
+        "answer_zh": "当我知道第二天有什么安排时，我会睡得更好。睡觉前，我会随手记下需要记住的事情，并提前准备好第二天要穿的衣服。这样，我就不会躺着睡不着，担心自己可能忘了什么。这是一个小习惯，却能带来很大的改变。",
+        "notes": [
+          {
+            "term": "what I've got coming up",
+            "explanation_zh": "what 引导 know 的宾语从句；have got something coming up 表示接下来有某项安排。"
+          },
+          {
+            "term": "jot down",
+            "explanation_zh": "表示快速、简短地记下。例：Let me jot down your number. 让我记一下你的号码。"
+          },
+          {
+            "term": "lay out the clothes I'm going to wear",
+            "explanation_zh": "lay out 表示摆放好、提前准备好；I'm going to wear 是省略关系代词的定语从句，修饰 clothes。"
+          },
+          {
+            "term": "end up lying awake worrying about",
+            "explanation_zh": "end up doing 表示最终处于某种状态；awake 描述躺着时仍清醒的状态，worrying about 是现在分词短语，描述伴随动作。"
+          },
+          {
+            "term": "what I might have forgotten",
+            "explanation_zh": "what 引导宾语从句；might have + 过去分词表示对过去发生的事情作不确定的推测。"
+          },
+          {
+            "term": "make a big difference",
+            "explanation_zh": "表示产生很大的影响。例：A little preparation can make a big difference. 一点准备就能带来很大的改变。"
+          }
+        ]
+      },
+      {
+        "title_en": "Listening to My Body",
+        "title_zh": "顺应身体的节奏",
+        "answer_en": "I used to stay up until I could barely keep my eyes open. These days, I try to call it a night as soon as I start feeling sleepy. On nights when I can't fall asleep, I avoid forcing myself to sleep and do something quiet for a while instead. I've realized that getting enough rest is just as important as getting things done.",
+        "answer_zh": "我以前常常熬夜，直到眼睛几乎睁不开。现在，我一开始觉得困，就尽量结束当天的活动去休息。遇到睡不着的晚上，我不会强迫自己入睡，而是先安静地做点别的事情。我意识到，获得充足的休息和完成任务同样重要。",
+        "notes": [
+          {
+            "term": "used to stay up",
+            "explanation_zh": "used to do 表示过去常做而现在有所改变的事情；stay up 表示熬夜。注意区别 be used to doing（习惯于做某事）。"
+          },
+          {
+            "term": "barely keep my eyes open",
+            "explanation_zh": "barely 表示几乎不能；keep + 宾语 + 形容词表示使某物保持某种状态。"
+          },
+          {
+            "term": "call it a night",
+            "explanation_zh": "地道口语，表示结束当天晚上的活动，准备休息。例：I'm exhausted. Let's call it a night. 我累坏了，今晚就到这儿吧。"
+          },
+          {
+            "term": "as soon as I start feeling sleepy",
+            "explanation_zh": "as soon as 引导时间状语从句，表示一……就……；start 后可以接动名词或不定式。"
+          },
+          {
+            "term": "on nights when I can't fall asleep",
+            "explanation_zh": "when 引导定语从句，修饰 nights；fall asleep 强调入睡这一过程，而 be asleep 表示已经睡着的状态。"
+          },
+          {
+            "term": "just as important as getting things done",
+            "explanation_zh": "as + 形容词原级 + as 表示两者程度相同；just 加强语气。getting enough rest 和 getting things done 都是动名词短语。"
+          }
+        ]
+      }
+    ]
   }
 ]
