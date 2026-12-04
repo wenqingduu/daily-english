@@ -31,6 +31,11 @@ h3.section{color:#777;font-size:13px;margin:32px 0 16px;font-weight:500}
 .notes{font-size:14px;line-height:1.9;margin-top:16px}
 .notes-title{font-weight:600;color:#555;margin-bottom:6px}
 .notes p{margin:5px 0}
+.dialogue-line{border-top:1px solid #f0f0f0;padding:13px 0}
+.dialogue-line .speaker{display:inline-block;min-width:26px;color:#777;font-weight:600}
+.dialogue-line .zh{display:inline}
+.dialogue-line .reveal{display:block;padding:5px 0}
+.dialogue-line .en{margin-top:5px}
 .actions{padding-top:20px;border-top:1px solid #efefef;margin-top:16px}
 .actions button{padding:9px 16px;border:1px solid #dcdcdc;border-radius:6px;background:#fff;cursor:pointer}
 .actions button.done{color:#247248;border-color:#cde4d6}
@@ -49,6 +54,10 @@ h3.section{color:#777;font-size:13px;margin:32px 0 16px;font-weight:500}
 <div class="voicebar"><span>发音</span><select id="voice" aria-label="朗读声音"><option value="auto">本机优先</option></select><button id="voiceTest" type="button" title="试听当前声音">试听</button><span>语速</span><select id="rate" aria-label="语速"><option value="0.85">慢速</option><option value="1" selected>正常</option><option value="1.12">稍快</option></select></div>
 <h3 class="section">问题</h3><div id="question"></div>
 <h3 class="section">参考回答</h3><div id="answers"></div>
+<div id="dialogueSection" hidden>
+<h3 class="section">日常对话</h3>
+<div id="dialogue"></div>
+</div>
 <div class="actions"><button id="done" type="button">标记已学</button></div>
 </section>
 <section id="history" hidden><h2>往日练习</h2><div id="historyList"></div></section>
@@ -98,6 +107,13 @@ function renderLesson(x){if(!x)return;stop();current=x;$('meta').textContent='Da
 $('title').textContent=x.topic_zh;
 $('question').replaceChildren(unit(x.question_zh,x.question_en));
 $('answers').replaceChildren(...x.options.map((o,i)=>{const a=document.createElement('article');a.className='answer';const h=document.createElement('h4');h.textContent=(i+1)+'. '+o.title_zh;a.append(h,unit(o.answer_zh,o.answer_en,o.notes||[]));return a}));
+const lines=Array.isArray(x.dialogue)?x.dialogue.filter(t=>t&&typeof t.zh==='string'&&typeof t.en==='string'):[];
+$('dialogueSection').hidden=!lines.length;
+$('dialogue').replaceChildren(...lines.map(t=>{
+  const row=document.createElement('div');row.className='dialogue-line';
+  const speaker=document.createElement('span');speaker.className='speaker';speaker.textContent=(t.speaker||'A')+'：';
+  row.append(speaker,unit(t.zh,t.en));return row;
+}));
 $('done').textContent=done.has(x.day)?'✓ 已学':'标记已学';$('done').classList.toggle('done',done.has(x.day));
 }
 function switchTab(name){$('today').hidden=name!=='today';$('history').hidden=name!=='history';
