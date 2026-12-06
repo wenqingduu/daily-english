@@ -1380,5 +1380,151 @@
         ]
       }
     ]
+  },
+  {
+    "day": 16,
+    "date": "2026-12-06",
+    "topic_en": "Asking for Help & Returning a Favor",
+    "topic_zh": "寻求帮助与回报人情",
+    "question_en": "Do you find it easy to ask for help when you need it?",
+    "question_zh": "当你需要帮助时，你觉得开口求助容易吗？",
+    "options": [
+      {
+        "title_en": "Being Independent",
+        "title_zh": "习惯独立解决",
+        "answer_en": "I usually try to figure things out on my own before asking for help. I don't want to put anyone out, especially if they're already busy. But if I've been going around in circles for a while, I'll reach out to someone who might be able to help.",
+        "answer_zh": "我通常会先试着独立解决问题，再开口求助。我不想给别人添麻烦，尤其是他们已经很忙的时候。但如果我一直在原地打转，就会联系可能帮得上忙的人。",
+        "notes": [
+          {
+            "term": "figure things out on my own",
+            "explanation_zh": "figure out 表示弄明白或解决；on my own 表示独自、靠自己。"
+          },
+          {
+            "term": "put anyone out",
+            "explanation_zh": "put someone out 表示给某人添麻烦或造成不便。例：I hope I'm not putting you out. 希望没给你添麻烦。"
+          },
+          {
+            "term": "I've been going around in circles",
+            "explanation_zh": "现在完成进行时强调持续至今的动作；go around in circles 表示反复尝试却毫无进展。"
+          },
+          {
+            "term": "reach out to someone",
+            "explanation_zh": "表示主动联系某人，常用于寻求帮助或支持。"
+          }
+        ]
+      },
+      {
+        "title_en": "Asking Directly",
+        "title_zh": "坦率地寻求帮助",
+        "answer_en": "I've got no problem asking for a hand as long as I'm clear about what I need. I try to give people enough notice rather than spring something on them at the last minute. If they can't help, I don't take it personally.",
+        "answer_zh": "只要我能说清楚自己需要什么，我就不介意开口求助。我尽量提前告诉别人，而不是在最后一刻突然提出请求。如果他们帮不上忙，我也不会往心里去。",
+        "notes": [
+          {
+            "term": "have no problem doing",
+            "explanation_zh": "表示做某事没有困难或不介意做某事；problem 后可直接接动名词。"
+          },
+          {
+            "term": "ask for a hand",
+            "explanation_zh": "表示请求别人搭把手；hand 在这里指帮助。"
+          },
+          {
+            "term": "give people enough notice",
+            "explanation_zh": "表示给别人足够的提前通知时间；notice 在这里指事先告知。"
+          },
+          {
+            "term": "spring something on someone",
+            "explanation_zh": "表示突然把消息、要求或任务抛给某人，让对方措手不及。"
+          },
+          {
+            "term": "take it personally",
+            "explanation_zh": "表示把某事视为针对自己，因而感到受冒犯或介意。"
+          }
+        ]
+      },
+      {
+        "title_en": "Helping Each Other",
+        "title_zh": "互相帮助",
+        "answer_en": "I used to feel awkward about asking for favors, but I've come to see it differently. Most of my friends are happy to lend a hand, and I'd do the same for them in a heartbeat. I make a point of thanking them and returning the favor whenever I can.",
+        "answer_zh": "我以前开口请别人帮忙时会觉得不好意思，但渐渐地，我的看法变了。我的大多数朋友都乐意帮忙，而我也会毫不犹豫地帮助他们。我会特意向他们道谢，并在有机会时回报他们的帮助。",
+        "notes": [
+          {
+            "term": "feel awkward about asking for favors",
+            "explanation_zh": "feel awkward about doing 表示做某事觉得尴尬；ask for a favor 表示请人帮忙。"
+          },
+          {
+            "term": "come to see it differently",
+            "explanation_zh": "come to do 表示逐渐形成某种认识；differently 是副词，修饰 see。"
+          },
+          {
+            "term": "lend a hand",
+            "explanation_zh": "表示搭把手、提供帮助。"
+          },
+          {
+            "term": "in a heartbeat",
+            "explanation_zh": "表示毫不犹豫地、立刻，常用于表达非常愿意做某事。"
+          },
+          {
+            "term": "make a point of doing",
+            "explanation_zh": "表示特意做某事或确保自己做到某事；of 后接动名词。"
+          },
+          {
+            "term": "return the favor",
+            "explanation_zh": "表示回报别人曾经给予的帮助。"
+          }
+        ]
+      }
+    ],
+    "dialogue": [
+      {
+        "speaker": "A",
+        "en": "Hey, could you give me a hand with something?",
+        "zh": "嘿，你能帮我个忙吗？"
+      },
+      {
+        "speaker": "B",
+        "en": "Sure. What do you need?",
+        "zh": "当然，你需要什么帮助？"
+      },
+      {
+        "speaker": "A",
+        "en": "I need to move this desk upstairs.",
+        "zh": "我需要把这张桌子搬到楼上。"
+      },
+      {
+        "speaker": "B",
+        "en": "No problem. When do you need it moved?",
+        "zh": "没问题。你需要什么时候搬好？"
+      },
+      {
+        "speaker": "A",
+        "en": "Would this afternoon work for you?",
+        "zh": "今天下午你方便吗？"
+      },
+      {
+        "speaker": "B",
+        "en": "Yeah, I should be free around three.",
+        "zh": "可以，我三点左右应该有空。"
+      },
+      {
+        "speaker": "A",
+        "en": "Thanks! I really appreciate it.",
+        "zh": "谢谢！真的很感谢你。"
+      },
+      {
+        "speaker": "B",
+        "en": "Don't mention it. It's no big deal.",
+        "zh": "别客气，小事一桩。"
+      },
+      {
+        "speaker": "A",
+        "en": "Let me buy you a coffee afterwards.",
+        "zh": "之后我请你喝杯咖啡吧。"
+      },
+      {
+        "speaker": "B",
+        "en": "Sounds good to me!",
+        "zh": "好呀！"
+      }
+    ]
   }
 ]
