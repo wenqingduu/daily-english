@@ -1526,5 +1526,139 @@
         "zh": "好呀！"
       }
     ]
+  },
+  {
+    "day": 17,
+    "date": "2026-12-07",
+    "topic_en": "Returning an Item & Customer Service",
+    "topic_zh": "退换商品与客服沟通",
+    "question_en": "What do you usually do when something you buy doesn't meet your expectations?",
+    "question_zh": "买到的东西不符合预期时，你通常会怎么做？",
+    "options": [
+      {
+        "title_en": "Giving It a Chance",
+        "title_zh": "先试试看",
+        "answer_en": "I usually give it a few days before deciding whether to return it. Sometimes it just takes a little getting used to. If it still doesn't live up to my expectations, I'll check the return policy and see what my options are.",
+        "answer_zh": "我通常会先试用几天，再决定是否退货。有时候只是需要一点时间适应。如果它仍然达不到我的预期，我就会查看退货政策，看看有哪些选择。",
+        "notes": [
+          {
+            "term": "give it a few days",
+            "explanation_zh": "表示先给它几天时间，观察情况再决定。"
+          },
+          {
+            "term": "take a little getting used to",
+            "explanation_zh": "表示需要一点时间适应；get used to 后接名词或动名词。"
+          },
+          {
+            "term": "live up to my expectations",
+            "explanation_zh": "表示达到我的预期；live up to 也可搭配 promises。"
+          },
+          {
+            "term": "see what my options are",
+            "explanation_zh": "表示看看有哪些选择；what 引导宾语从句，使用陈述语序。"
+          }
+        ]
+      },
+      {
+        "title_en": "Speaking Up Politely",
+        "title_zh": "礼貌地提出问题",
+        "answer_en": "If there's something wrong with an item, I'll get in touch with customer service. I try to explain the issue without sounding too demanding. I'd be happy with a replacement as long as it works properly.",
+        "answer_zh": "如果商品有问题，我会联系客服。我尽量把问题解释清楚，同时不让自己的语气显得过于强硬。只要换来的商品能正常使用，我就可以接受。",
+        "notes": [
+          {
+            "term": "there's something wrong with",
+            "explanation_zh": "表示某物出了问题。"
+          },
+          {
+            "term": "get in touch with",
+            "explanation_zh": "表示与某人取得联系。"
+          },
+          {
+            "term": "without sounding too demanding",
+            "explanation_zh": "without 后接动名词；sound 是系动词，后接形容词 demanding，表示听起来要求过多。"
+          },
+          {
+            "term": "I'd be happy with",
+            "explanation_zh": "would be happy with 表示愿意接受某个方案，语气委婉。"
+          }
+        ]
+      },
+      {
+        "title_en": "Learning from the Experience",
+        "title_zh": "从购物经历中吸取经验",
+        "answer_en": "If returning something is more trouble than it's worth, I might just keep it. That doesn't mean I'm happy with the purchase, though. Next time, I'll pay closer attention to the reviews so I don't end up making the same mistake.",
+        "answer_zh": "如果退货太麻烦、不值得折腾，我可能就留下它。不过，这并不意味着我对这次购物满意。下次我会更仔细地看评价，以免最后又犯同样的错误。",
+        "notes": [
+          {
+            "term": "more trouble than it's worth",
+            "explanation_zh": "表示麻烦程度超过其价值，即不值得折腾。"
+          },
+          {
+            "term": "though",
+            "explanation_zh": "放在句末表示不过，补充与前文相反的观点。"
+          },
+          {
+            "term": "pay closer attention to",
+            "explanation_zh": "表示更加留意；closer 修饰 attention，to 是介词。"
+          },
+          {
+            "term": "end up making",
+            "explanation_zh": "end up doing 表示最终做了某事，常用于非预期结果。"
+          }
+        ]
+      }
+    ],
+    "dialogue": [
+      {
+        "speaker": "A",
+        "en": "Hi, I'd like to return this jacket.",
+        "zh": "你好，我想退掉这件夹克。"
+      },
+      {
+        "speaker": "B",
+        "en": "Sure. Is there anything wrong with it?",
+        "zh": "好的。它有什么问题吗？"
+      },
+      {
+        "speaker": "A",
+        "en": "It's a little too small for me.",
+        "zh": "我穿着有点小。"
+      },
+      {
+        "speaker": "B",
+        "en": "Would you like to try a larger size?",
+        "zh": "您想试试大一号的吗？"
+      },
+      {
+        "speaker": "A",
+        "en": "Actually, I'd prefer a refund.",
+        "zh": "其实，我更想退款。"
+      },
+      {
+        "speaker": "B",
+        "en": "Do you have the receipt with you?",
+        "zh": "您带购物小票了吗？"
+      },
+      {
+        "speaker": "A",
+        "en": "Yes, here you go.",
+        "zh": "带了，给您。"
+      },
+      {
+        "speaker": "B",
+        "en": "Great. I'll put the refund back on your card.",
+        "zh": "好的，我会把钱退回您的银行卡。"
+      },
+      {
+        "speaker": "A",
+        "en": "How long will that take?",
+        "zh": "大概需要多久？"
+      },
+      {
+        "speaker": "B",
+        "en": "Usually three to five business days.",
+        "zh": "通常需要三到五个工作日。"
+      }
+    ]
   }
 ]
