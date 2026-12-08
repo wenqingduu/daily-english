@@ -1660,5 +1660,139 @@
         "zh": "通常需要三到五个工作日。"
       }
     ]
+  },
+  {
+    "day": 18,
+    "date": "2026-12-08",
+    "topic_en": "At the Airport & Catching a Flight",
+    "topic_zh": "机场值机与乘坐飞机",
+    "question_en": "How do you usually prepare for a flight and spend your time at the airport?",
+    "question_zh": "你通常如何为乘飞机做准备，又会怎样度过在机场的时间？",
+    "options": [
+      {
+        "title_en": "Planning Ahead",
+        "title_zh": "提前做好准备",
+        "answer_en": "I like to leave myself plenty of time to get to the airport. I check in online whenever possible and make sure my passport is somewhere I can easily get to it. The last thing I want is to be rushing through the terminal just before boarding.",
+        "answer_zh": "我喜欢给自己留出充足的时间去机场。只要可以，我就会在网上办理值机，并确保护照放在容易拿到的地方。我最不希望的就是在登机前匆忙穿过航站楼。",
+        "notes": [
+          {
+            "term": "leave myself plenty of time",
+            "explanation_zh": "表示给自己留出充足的时间；plenty of 后可接可数名词复数或不可数名词。"
+          },
+          {
+            "term": "whenever possible",
+            "explanation_zh": "表示只要有可能，可理解为 whenever it is possible。"
+          },
+          {
+            "term": "somewhere I can easily get to it",
+            "explanation_zh": "表示一个我能轻松拿到它的地方；get to 在这里表示够到或接触到。"
+          },
+          {
+            "term": "The last thing I want is to ...",
+            "explanation_zh": "表示我最不希望的就是……；不定式作表语。"
+          }
+        ]
+      },
+      {
+        "title_en": "Packing Light",
+        "title_zh": "轻装出行",
+        "answer_en": "I try to get by with just a carry-on, especially on short trips. Not having to wait for my luggage saves me a fair amount of time. I also keep anything I might need during the flight within easy reach.",
+        "answer_zh": "我尽量只带一个随身行李箱，尤其是短途旅行。不必等待托运行李能为我节省不少时间。我也会把飞行途中可能需要的东西放在随手可及的地方。",
+        "notes": [
+          {
+            "term": "get by with",
+            "explanation_zh": "表示仅凭某物就能应付；强调资源有限但足够。"
+          },
+          {
+            "term": "Not having to wait",
+            "explanation_zh": "否定动名词短语作主语，表示不必等待这件事。"
+          },
+          {
+            "term": "a fair amount of time",
+            "explanation_zh": "表示相当多的时间；amount of 通常修饰不可数名词。"
+          },
+          {
+            "term": "within easy reach",
+            "explanation_zh": "表示在随手可及的范围内。"
+          }
+        ]
+      },
+      {
+        "title_en": "Taking It Easy",
+        "title_zh": "从容候机",
+        "answer_en": "Once I've made it through security, I tend to find somewhere quiet to sit. I keep an eye on the departure board in case the gate changes. If I've got time to spare, I'll grab something to eat before getting on the plane.",
+        "answer_zh": "通过安检后，我通常会找个安静的地方坐下。我会留意航班出发信息屏，以防登机口发生变化。如果还有空余时间，我会在登机前吃点东西。",
+        "notes": [
+          {
+            "term": "make it through security",
+            "explanation_zh": "表示顺利通过安检；make it through 强调成功通过某个过程。"
+          },
+          {
+            "term": "somewhere quiet to sit",
+            "explanation_zh": "形容词 quiet 放在 somewhere 后面，不定式 to sit 说明用途。"
+          },
+          {
+            "term": "keep an eye on",
+            "explanation_zh": "表示持续留意或关注某事。"
+          },
+          {
+            "term": "time to spare",
+            "explanation_zh": "表示富余的时间；to spare 作后置修饰语。"
+          }
+        ]
+      }
+    ],
+    "dialogue": [
+      {
+        "speaker": "A",
+        "en": "Hi, is this the check-in counter for flight 208?",
+        "zh": "您好，这是208号航班的值机柜台吗？"
+      },
+      {
+        "speaker": "B",
+        "en": "Yes. May I see your passport, please?",
+        "zh": "是的。可以看一下您的护照吗？"
+      },
+      {
+        "speaker": "A",
+        "en": "Sure, here you go.",
+        "zh": "当然，给您。"
+      },
+      {
+        "speaker": "B",
+        "en": "Do you have any bags to check in?",
+        "zh": "您有需要托运的行李吗？"
+      },
+      {
+        "speaker": "A",
+        "en": "Just this suitcase. Can I keep my backpack with me?",
+        "zh": "只有这个行李箱。我可以随身带着背包吗？"
+      },
+      {
+        "speaker": "B",
+        "en": "Of course. Would you prefer a window or an aisle seat?",
+        "zh": "当然。您更喜欢靠窗还是靠过道的座位？"
+      },
+      {
+        "speaker": "A",
+        "en": "An aisle seat, if possible.",
+        "zh": "如果可以的话，我想要靠过道的座位。"
+      },
+      {
+        "speaker": "B",
+        "en": "Here’s your boarding pass. Your gate is B12.",
+        "zh": "这是您的登机牌，登机口是B12。"
+      },
+      {
+        "speaker": "A",
+        "en": "What time does boarding start?",
+        "zh": "几点开始登机？"
+      },
+      {
+        "speaker": "B",
+        "en": "At ten thirty. Enjoy your flight!",
+        "zh": "十点半。祝您旅途愉快！"
+      }
+    ]
   }
 ]
