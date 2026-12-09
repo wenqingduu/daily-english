@@ -1794,5 +1794,139 @@
         "zh": "十点半。祝您旅途愉快！"
       }
     ]
+  },
+  {
+    "day": 19,
+    "date": "2026-12-09",
+    "topic_en": "Checking In at a Hotel",
+    "topic_zh": "酒店入住与住宿体验",
+    "question_en": "What matters most to you when you stay at a hotel?",
+    "question_zh": "入住酒店时，你最看重什么？",
+    "options": [
+      {
+        "title_en": "Comfort Comes First",
+        "title_zh": "舒适优先",
+        "answer_en": "I'm not too fussed about how fancy a hotel is, as long as the room is clean and quiet. After a long day out, all I want to do is take a hot shower and get a good night's sleep. A comfortable bed makes all the difference.",
+        "answer_zh": "我不太在意酒店有多豪华，只要房间干净安静就行。在外面奔波一天后，我只想洗个热水澡，好好睡一觉。一张舒适的床真的很重要。",
+        "notes": [
+          {
+            "term": "not too fussed about",
+            "explanation_zh": "表示不太在意某事；about 后可接名词或从句。"
+          },
+          {
+            "term": "how fancy a hotel is",
+            "explanation_zh": "how 引导介词 about 的宾语从句，使用陈述语序。"
+          },
+          {
+            "term": "all I want to do is take",
+            "explanation_zh": "all I want to do 作主语；前面含有 do 时，is 后的不定式可以省略 to。"
+          },
+          {
+            "term": "make all the difference",
+            "explanation_zh": "表示产生决定性的影响，让体验大不相同。"
+          }
+        ]
+      },
+      {
+        "title_en": "Location Matters",
+        "title_zh": "地理位置很重要",
+        "answer_en": "I'd rather stay somewhere central than spend half my day getting from one place to another. I usually look for a hotel within walking distance of a subway station. Even if it costs a little more, I think it's worth paying extra for the convenience.",
+        "answer_zh": "我宁愿住在市中心附近，也不愿花半天时间在不同地点之间奔波。我通常会找一家步行就能到地铁站的酒店。即使贵一点，我也觉得为了方便多花些钱是值得的。",
+        "notes": [
+          {
+            "term": "would rather do A than do B",
+            "explanation_zh": "表示宁愿做 A 而不愿做 B，两边使用动词原形。"
+          },
+          {
+            "term": "spend time doing",
+            "explanation_zh": "表示花时间做某事；spend 后接时间，再接动名词。"
+          },
+          {
+            "term": "within walking distance of",
+            "explanation_zh": "表示距离某处不远，步行即可到达。"
+          },
+          {
+            "term": "worth paying extra for",
+            "explanation_zh": "be worth doing 表示值得做某事；pay extra for 表示为某物额外付费。"
+          }
+        ]
+      },
+      {
+        "title_en": "A Smooth Check-in",
+        "title_zh": "顺畅的入住体验",
+        "answer_en": "I appreciate it when the staff are helpful without being overbearing. If I arrive before check-in time, it's nice to be able to leave my bags at reception. I also like to know what's included in the room rate so I don't get caught off guard by extra charges.",
+        "answer_zh": "我喜欢工作人员热心帮忙，但又不会过度打扰。如果我在入住时间之前到达，能够把行李寄存在前台就很好。我也希望知道房费包含哪些服务，以免被额外收费弄得措手不及。",
+        "notes": [
+          {
+            "term": "I appreciate it when",
+            "explanation_zh": "表示当某种情况发生时，我很感激或很喜欢；it 指代后面描述的情形。"
+          },
+          {
+            "term": "without being overbearing",
+            "explanation_zh": "without 是介词，后接动名词；overbearing 表示过于强势或过度干涉。"
+          },
+          {
+            "term": "what's included in the room rate",
+            "explanation_zh": "what 引导 know 的宾语从句；be included in 表示被包含在……之中。"
+          },
+          {
+            "term": "get caught off guard",
+            "explanation_zh": "表示毫无准备、措手不及；by 后接造成意外的原因。"
+          }
+        ]
+      }
+    ],
+    "dialogue": [
+      {
+        "speaker": "A",
+        "en": "Hi, I have a reservation under the name Chen.",
+        "zh": "您好，我用陈这个姓预订了房间。"
+      },
+      {
+        "speaker": "B",
+        "en": "Welcome! Could I see your ID, please?",
+        "zh": "欢迎光临！可以看一下您的身份证件吗？"
+      },
+      {
+        "speaker": "A",
+        "en": "Sure. Is my room ready yet?",
+        "zh": "当然。我的房间准备好了吗？"
+      },
+      {
+        "speaker": "B",
+        "en": "Not quite. It'll be ready around two.",
+        "zh": "还没有。大概两点就能准备好。"
+      },
+      {
+        "speaker": "A",
+        "en": "Could I leave my luggage here in the meantime?",
+        "zh": "这段时间我可以把行李寄存在这里吗？"
+      },
+      {
+        "speaker": "B",
+        "en": "Absolutely. We can hold it for you.",
+        "zh": "当然可以。我们可以帮您保管。"
+      },
+      {
+        "speaker": "A",
+        "en": "Thanks. Is breakfast included in the room rate?",
+        "zh": "谢谢。房费包含早餐吗？"
+      },
+      {
+        "speaker": "B",
+        "en": "Yes, breakfast is served from seven to ten.",
+        "zh": "是的，早餐供应时间是七点到十点。"
+      },
+      {
+        "speaker": "A",
+        "en": "Great! What time do I need to check out?",
+        "zh": "太好了！我需要几点退房？"
+      },
+      {
+        "speaker": "B",
+        "en": "By noon, please.",
+        "zh": "请在中午十二点前退房。"
+      }
+    ]
   }
 ]
