@@ -1928,5 +1928,139 @@
         "zh": "请在中午十二点前退房。"
       }
     ]
+  },
+  {
+    "day": 20,
+    "date": "2026-12-10",
+    "topic_en": "Making Appointments",
+    "topic_zh": "预约与安排时间",
+    "question_en": "How do you usually fit appointments into a busy schedule?",
+    "question_zh": "你通常如何在忙碌的日程中安排预约？",
+    "options": [
+      {
+        "title_en": "Planning in Advance",
+        "title_zh": "提前规划",
+        "answer_en": "I try to book appointments well in advance so I have more time slots to choose from. I usually pencil them into my calendar and set a reminder. That way, I'm less likely to double-book myself.",
+        "answer_zh": "我尽量提前预约，这样就有更多时间段可供选择。我通常会先把预约暂定在日历上，并设置提醒。这样，我就不太容易把两件事安排在同一时间。",
+        "notes": [
+          {
+            "term": "well in advance",
+            "explanation_zh": "表示提前很久；well 在这里加强 in advance 的程度。"
+          },
+          {
+            "term": "time slots to choose from",
+            "explanation_zh": "to choose from 是后置定语，表示可供选择的时间段；from 不可省略。"
+          },
+          {
+            "term": "pencil something in",
+            "explanation_zh": "表示暂定某项安排，之后仍可调整。"
+          },
+          {
+            "term": "be less likely to do",
+            "explanation_zh": "表示做某事的可能性更小；double-book oneself 指给自己安排了时间冲突的事项。"
+          }
+        ]
+      },
+      {
+        "title_en": "Keeping Things Flexible",
+        "title_zh": "保持时间灵活",
+        "answer_en": "My schedule tends to change from week to week, so I prefer to book things a few days ahead. If the time I want isn't available, I ask to be put on a waiting list. Sometimes a slot opens up at short notice.",
+        "answer_zh": "我的日程往往每周都有变化，所以我更喜欢提前几天预约。如果我想要的时间没有空位，我会请求加入候补名单。有时临时就会有空位腾出来。",
+        "notes": [
+          {
+            "term": "from week to week",
+            "explanation_zh": "表示每周之间有所变化；类似表达有 from day to day。"
+          },
+          {
+            "term": "the time I want",
+            "explanation_zh": "I want 是省略关系代词的定语从句，修饰 the time。"
+          },
+          {
+            "term": "ask to be put on a waiting list",
+            "explanation_zh": "ask to do 表示请求做某事；to be put 是不定式的被动形式，表示请求被加入候补名单。"
+          },
+          {
+            "term": "open up at short notice",
+            "explanation_zh": "open up 表示空位出现；at short notice 表示在很短的提前通知时间内、临时地。"
+          }
+        ]
+      },
+      {
+        "title_en": "Making the Most of My Time",
+        "title_zh": "充分利用时间",
+        "answer_en": "Whenever possible, I try to arrange appointments around things I'm already doing. If I'm heading into town anyway, I might as well get my haircut while I'm there. It saves me having to make a separate trip.",
+        "answer_zh": "只要有可能，我就尽量结合已有的安排来预约。如果我反正要进城，不如趁在那里时顺便剪个头发。这样就省得我专门再跑一趟。",
+        "notes": [
+          {
+            "term": "arrange appointments around",
+            "explanation_zh": "表示围绕已有安排来协调预约时间；around 在这里表示以其他事项为参照。"
+          },
+          {
+            "term": "head into town",
+            "explanation_zh": "表示前往城里或市中心；head 在这里是动词，表示朝某处前进。"
+          },
+          {
+            "term": "might as well do",
+            "explanation_zh": "表示既然条件如此，不妨做某事；后接动词原形。"
+          },
+          {
+            "term": "save me having to do",
+            "explanation_zh": "表示让我免于不得不做某事；也可以说 save me from having to do。"
+          }
+        ]
+      }
+    ],
+    "dialogue": [
+      {
+        "speaker": "A",
+        "en": "Hi, I'd like to book a haircut.",
+        "zh": "您好，我想预约剪发。"
+      },
+      {
+        "speaker": "B",
+        "en": "Sure. What day works best for you?",
+        "zh": "好的。您哪天最方便？"
+      },
+      {
+        "speaker": "A",
+        "en": "Do you have anything available on Saturday?",
+        "zh": "周六有空余的预约时间吗？"
+      },
+      {
+        "speaker": "B",
+        "en": "We've got an opening at eleven.",
+        "zh": "我们十一点有个空位。"
+      },
+      {
+        "speaker": "A",
+        "en": "Is there anything a little later?",
+        "zh": "有没有稍晚一点的时间？"
+      },
+      {
+        "speaker": "B",
+        "en": "I can fit you in at two thirty.",
+        "zh": "我可以给您安排在两点半。"
+      },
+      {
+        "speaker": "A",
+        "en": "That would be perfect.",
+        "zh": "那太合适了。"
+      },
+      {
+        "speaker": "B",
+        "en": "Can I take your name, please?",
+        "zh": "请问您贵姓？"
+      },
+      {
+        "speaker": "A",
+        "en": "It's Chen. Thanks for fitting me in.",
+        "zh": "我姓陈。谢谢您帮我安排时间。"
+      },
+      {
+        "speaker": "B",
+        "en": "No problem. See you on Saturday!",
+        "zh": "不客气。周六见！"
+      }
+    ]
   }
 ]
