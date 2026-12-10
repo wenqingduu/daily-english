@@ -2062,5 +2062,139 @@
         "zh": "不客气。周六见！"
       }
     ]
+  },
+  {
+    "day": 21,
+    "date": "2026-12-11",
+    "topic_en": "Returning an Online Purchase",
+    "topic_zh": "网购退货与退款",
+    "question_en": "Have you ever returned something you bought online? What was the process like?",
+    "question_zh": "你有没有退过网购的商品？退货过程怎么样？",
+    "options": [
+      {
+        "title_en": "A Smooth Return",
+        "title_zh": "顺利的退货体验",
+        "answer_en": "I once ordered a pair of shoes online, but they didn't fit quite right when they arrived. Luckily, the return process was pretty straightforward. I filled out a return form, printed the shipping label, and dropped the parcel off at a collection point. The refund came through a few days later, so I was happy with how it was handled.",
+        "answer_zh": "我曾经在网上买过一双鞋，但收到货后发现不太合脚。幸运的是，退货流程相当简单。我填写了退货申请表，打印了寄件标签，然后把包裹送到了一个揽收点。几天后退款就到账了，所以我对整个处理过程很满意。",
+        "notes": [
+          {
+            "term": "fit quite right",
+            "explanation_zh": "表示尺寸或合身程度不太合适；quite 在这里修饰 right，语气比 simply not fit 更委婉。"
+          },
+          {
+            "term": "straightforward",
+            "explanation_zh": "形容流程简单明了、不复杂。常用来评价手续、说明或操作过程。"
+          },
+          {
+            "term": "drop something off",
+            "explanation_zh": "表示把某物送到指定地点；off 是副词，代词作宾语时放在 drop 和 off 之间，例如 drop it off。"
+          },
+          {
+            "term": "come through",
+            "explanation_zh": "在付款语境中表示款项到账或成功处理。The refund came through 指退款到账了。"
+          }
+        ]
+      },
+      {
+        "title_en": "A Frustrating Experience",
+        "title_zh": "令人头疼的退货经历",
+        "answer_en": "I've had a few frustrating experiences with online returns. One time, the item arrived damaged, and the seller kept asking me to provide more photos. I had to follow up several times before they finally approved the return. It was such a hassle that I now check the return policy before placing an order.",
+        "answer_zh": "我有过几次网购退货不太愉快的经历。有一次，商品送到时已经损坏了，卖家却一直让我补充照片。我反复跟进了好几次，他们才终于批准退货。整个过程特别麻烦，所以现在我下单前都会先查看退货政策。",
+        "notes": [
+          {
+            "term": "I've had a few experiences with",
+            "explanation_zh": "现在完成时表示截至目前积累的经历；后面可接 positive、frustrating 等形容词描述体验。"
+          },
+          {
+            "term": "keep asking someone to do",
+            "explanation_zh": "表示反复要求某人做某事；keep 后接动名词 asking，ask 后接宾语和带 to 的不定式。"
+          },
+          {
+            "term": "follow up",
+            "explanation_zh": "表示跟进、追问处理进度，常用于客服、工作邮件和申请流程。"
+          },
+          {
+            "term": "such a hassle that...",
+            "explanation_zh": "such a/an + 形容词 + 名词 + that 引导结果状语从句，表示“如此……以至于……”。"
+          }
+        ]
+      },
+      {
+        "title_en": "Shopping More Carefully",
+        "title_zh": "更加谨慎地网购",
+        "answer_en": "I try to avoid returns by checking the product details carefully before I buy anything. I read customer reviews, compare the measurements, and make sure I understand what's included. If I'm still unsure, I'd rather contact the seller than take a chance. It takes a little extra time, but it saves me the trouble of sending things back.",
+        "answer_zh": "我会在购买之前仔细查看商品详情，尽量避免退货。我会阅读买家评价、对比尺寸，并确认自己了解商品包含哪些东西。如果还是拿不准，我宁愿联系卖家，也不愿冒险下单。虽然这会多花一点时间，但能省去退货的麻烦。",
+        "notes": [
+          {
+            "term": "avoid doing something",
+            "explanation_zh": "avoid 是及物动词，后面接动名词，不能直接接 to do；avoid returns 也可表示避免退货这件事。"
+          },
+          {
+            "term": "make sure (that)...",
+            "explanation_zh": "表示确保、确认；后面可接 that 宾语从句，口语中 that 经常省略。"
+          },
+          {
+            "term": "I'd rather A than B",
+            "explanation_zh": "表示“我宁愿 A，也不愿 B”；连接两个动作时通常使用动词原形。"
+          },
+          {
+            "term": "save someone the trouble of doing",
+            "explanation_zh": "表示省去某人做某事的麻烦；of 是介词，后接动名词 sending。"
+          }
+        ]
+      }
+    ],
+    "dialogue": [
+      {
+        "speaker": "A",
+        "en": "Hi, I'd like to return an item from my order.",
+        "zh": "您好，我想退回订单中的一件商品。"
+      },
+      {
+        "speaker": "B",
+        "en": "Of course. Do you have your order number?",
+        "zh": "当然可以。您有订单号吗？"
+      },
+      {
+        "speaker": "A",
+        "en": "Yes, it's 58321. The jacket is too small.",
+        "zh": "有，订单号是58321。这件夹克太小了。"
+      },
+      {
+        "speaker": "B",
+        "en": "I'm sorry to hear that. Would you like a refund or an exchange?",
+        "zh": "很抱歉出现这种情况。您想退款还是换货？"
+      },
+      {
+        "speaker": "A",
+        "en": "A refund, please. How do I send it back?",
+        "zh": "麻烦给我退款。请问我该怎么寄回去？"
+      },
+      {
+        "speaker": "B",
+        "en": "I'll email you a prepaid return label.",
+        "zh": "我会给您发送一张预付运费的退货标签。"
+      },
+      {
+        "speaker": "A",
+        "en": "Great. Do I need to print it out?",
+        "zh": "太好了。我需要把它打印出来吗？"
+      },
+      {
+        "speaker": "B",
+        "en": "Yes. Just attach it to the parcel and drop it off.",
+        "zh": "需要。把它贴在包裹上，然后送到揽收点就可以了。"
+      },
+      {
+        "speaker": "A",
+        "en": "How long will the refund take?",
+        "zh": "退款大概需要多久？"
+      },
+      {
+        "speaker": "B",
+        "en": "It usually takes five to seven business days after we receive it.",
+        "zh": "我们收到商品后，通常需要五到七个工作日。"
+      }
+    ]
   }
 ]
