@@ -2196,5 +2196,127 @@
         "zh": "我们收到商品后，通常需要五到七个工作日。"
       }
     ]
+  },
+  {
+    "day": 22,
+    "date": "2026-12-12",
+    "topic_en": "Ordering Coffee & Making Small Talk",
+    "topic_zh": "咖啡店点单与日常闲聊",
+    "question_en": "What's your usual coffee order, and do you ever chat with the barista?",
+    "question_zh": "你平时点什么咖啡？会和咖啡师随便聊几句吗？",
+    "options": [
+      {
+        "title_en": "Keeping It Simple",
+        "title_zh": "简单点单",
+        "answer_en": "I usually go for an iced latte with no sugar. I like to keep my order simple, especially when there's a long line. I normally just say hello, place my order, and find a seat. If the café isn't too busy, I might ask the barista how their day's going.",
+        "answer_zh": "我通常点一杯不加糖的冰拿铁。我喜欢简单点单，尤其是在排队的人很多的时候。一般我就打个招呼、点好咖啡，然后找个座位。如果店里不太忙，我可能会问问咖啡师今天过得怎么样。",
+        "notes": [
+          {
+            "term": "go for something",
+            "explanation_zh": "口语中表示“选择某样东西”，例如 I think I'll go for a latte.（我想点拿铁。）"
+          },
+          {
+            "term": "keep something simple",
+            "explanation_zh": "表示让事情保持简单；keep + 宾语 + 形容词，是常见的宾语补足语结构。"
+          },
+          {
+            "term": "how someone's day is going",
+            "explanation_zh": "用来轻松询问近况，如 How's your day going?（今天过得怎么样？）比正式寒暄更自然。"
+          }
+        ]
+      },
+      {
+        "title_en": "Trying Something New",
+        "title_zh": "尝试新口味",
+        "answer_en": "I tend to order the same thing, but lately I've been trying different drinks. If I can't decide, I'll ask the barista what they'd recommend. Last time, they suggested an oat milk cappuccino, and I ended up loving it. It's a nice way to discover something new.",
+        "answer_zh": "我一般总点同一种，但最近一直在尝试不同的饮品。如果拿不定主意，我就会问咖啡师推荐什么。上次他们推荐了燕麦奶卡布奇诺，结果我特别喜欢。这是发现新口味的一个好办法。",
+        "notes": [
+          {
+            "term": "tend to do something",
+            "explanation_zh": "表示“通常倾向于做某事”，用来描述习惯，而不是每次都如此。"
+          },
+          {
+            "term": "I've been trying...",
+            "explanation_zh": "现在完成进行时 have/has been + doing，强调从之前开始并持续到现在的尝试。"
+          },
+          {
+            "term": "end up doing something",
+            "explanation_zh": "表示“结果最后做了某事”，后面用动名词，如 ended up loving it。"
+          }
+        ]
+      },
+      {
+        "title_en": "Having a Quick Chat",
+        "title_zh": "轻松聊几句",
+        "answer_en": "There's a little café near my place, and I've become a regular there. The staff sometimes remember my order, which makes the place feel welcoming. We usually exchange a few words about the weather or how busy the morning has been. Those small conversations can really brighten my day.",
+        "answer_zh": "我住处附近有一家小咖啡店，我已经是那里的常客了。店员有时候会记得我点什么，让人觉得很亲切。我们通常会聊几句天气，或者早上忙不忙。这种短短的交流真的能让我心情变好。",
+        "notes": [
+          {
+            "term": "become a regular",
+            "explanation_zh": "表示成为某家店的常客；regular 在这里是名词，指经常光顾的顾客。"
+          },
+          {
+            "term": "which makes the place feel welcoming",
+            "explanation_zh": "which 引导非限制性定语从句，补充说明前面“店员记得我的订单”这件事带来的感受。"
+          },
+          {
+            "term": "brighten someone's day",
+            "explanation_zh": "地道表达，意为“让某人这一天更开心”，例如 Your message really brightened my day."
+          }
+        ]
+      }
+    ],
+    "dialogue": [
+      {
+        "speaker": "A",
+        "en": "Hi there! What can I get started for you?",
+        "zh": "你好！想先点些什么？"
+      },
+      {
+        "speaker": "B",
+        "en": "Could I get a medium iced latte, please?",
+        "zh": "我可以要一杯中杯冰拿铁吗？"
+      },
+      {
+        "speaker": "A",
+        "en": "Of course. Would you like regular milk or oat milk?",
+        "zh": "当然可以。你要普通牛奶还是燕麦奶？"
+      },
+      {
+        "speaker": "B",
+        "en": "Oat milk, please. Is there an extra charge?",
+        "zh": "燕麦奶，谢谢。需要额外收费吗？"
+      },
+      {
+        "speaker": "A",
+        "en": "It's fifty cents extra. Is that okay?",
+        "zh": "需要多加五十美分，可以吗？"
+      },
+      {
+        "speaker": "B",
+        "en": "That's fine. And could you make it less sweet?",
+        "zh": "没问题。另外，可以少放点糖吗？"
+      },
+      {
+        "speaker": "A",
+        "en": "Sure thing! Anything else for you today?",
+        "zh": "当然可以！今天还需要别的吗？"
+      },
+      {
+        "speaker": "B",
+        "en": "That's everything. How's your morning going?",
+        "zh": "就这些。你今天早上过得怎么样？"
+      },
+      {
+        "speaker": "A",
+        "en": "Pretty busy, but not too bad. Thanks for asking!",
+        "zh": "挺忙的，不过还不错。谢谢关心！"
+      },
+      {
+        "speaker": "B",
+        "en": "Glad to hear it. Have a good one!",
+        "zh": "那就好。祝你今天愉快！"
+      }
+    ]
   }
 ]
