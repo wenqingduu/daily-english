@@ -2318,5 +2318,127 @@
         "zh": "那就好。祝你今天愉快！"
       }
     ]
+  },
+  {
+    "day": 23,
+    "date": "2026-12-13",
+    "topic_en": "Asking for Directions",
+    "topic_zh": "问路与指路",
+    "question_en": "What do you usually do when you get lost in an unfamiliar place?",
+    "question_zh": "在不熟悉的地方迷路时，你通常会怎么做？",
+    "options": [
+      {
+        "title_en": "Using My Phone",
+        "title_zh": "使用手机导航",
+        "answer_en": "I usually pull out my phone and look up where I am. If I'm not sure which way to go, I follow the walking directions. I also try to keep an eye out for familiar landmarks.",
+        "answer_zh": "我通常会拿出手机，查一下自己在哪里。如果不确定该往哪边走，我就跟着步行导航走。我也会留意熟悉的地标。",
+        "notes": [
+          {
+            "term": "pull out my phone",
+            "explanation_zh": "表示拿出手机，pull out 常用于从口袋或包里取出东西。"
+          },
+          {
+            "term": "which way to go",
+            "explanation_zh": "疑问词 + to do 结构，表示该往哪个方向走。"
+          },
+          {
+            "term": "keep an eye out for",
+            "explanation_zh": "表示留意、注意寻找某人或某物。"
+          }
+        ]
+      },
+      {
+        "title_en": "Asking a Local",
+        "title_zh": "向当地人问路",
+        "answer_en": "I'd rather ask someone nearby than walk around in circles. I normally start with 'Excuse me' and ask if they know how to get to my destination. Most people are happy to point me in the right direction.",
+        "answer_zh": "比起一直绕圈子，我更愿意问问附近的人。我通常先说一句“不好意思，打扰一下”，然后问他们知不知道怎么去我的目的地。大多数人都乐意给我指路。",
+        "notes": [
+          {
+            "term": "would rather do A than do B",
+            "explanation_zh": "宁愿做 A 而不愿做 B，两处动词均用原形。"
+          },
+          {
+            "term": "walk around in circles",
+            "explanation_zh": "表示绕圈子走，也可比喻做事毫无进展。"
+          },
+          {
+            "term": "point someone in the right direction",
+            "explanation_zh": "表示给某人指明正确方向，也可以指提供有用的指导。"
+          }
+        ]
+      },
+      {
+        "title_en": "Taking It Easy",
+        "title_zh": "从容应对",
+        "answer_en": "I try not to panic when I lose my way. If I have time to spare, I don't mind taking a little detour. Sometimes I come across a nice shop or a quiet street that I wouldn't have found otherwise.",
+        "answer_zh": "迷路时我尽量不慌张。如果时间充裕，我不介意稍微绕点路。有时候我会偶然发现一家不错的小店或一条安静的街道，要不是绕路，我可能根本不会发现它们。",
+        "notes": [
+          {
+            "term": "time to spare",
+            "explanation_zh": "表示有富余的时间，have time to spare 即时间充裕。"
+          },
+          {
+            "term": "don't mind doing",
+            "explanation_zh": "表示不介意做某事，mind 后接动名词。"
+          },
+          {
+            "term": "wouldn't have found otherwise",
+            "explanation_zh": "wouldn't have + 过去分词表示对过去假设结果的推测；otherwise 表示要不是这样。"
+          }
+        ]
+      }
+    ],
+    "dialogue": [
+      {
+        "speaker": "A",
+        "en": "Excuse me, is there a subway station near here?",
+        "zh": "不好意思，请问这附近有地铁站吗？"
+      },
+      {
+        "speaker": "B",
+        "en": "Yes, there's one just around the corner.",
+        "zh": "有，就在拐角附近。"
+      },
+      {
+        "speaker": "A",
+        "en": "Which way should I go?",
+        "zh": "我应该往哪边走？"
+      },
+      {
+        "speaker": "B",
+        "en": "Go straight and turn left at the traffic lights.",
+        "zh": "直走，在红绿灯处左转。"
+      },
+      {
+        "speaker": "A",
+        "en": "Is it far from here?",
+        "zh": "离这里远吗？"
+      },
+      {
+        "speaker": "B",
+        "en": "Not at all. It's about a five-minute walk.",
+        "zh": "一点也不远，走路大概五分钟。"
+      },
+      {
+        "speaker": "A",
+        "en": "Will I see the entrance on my left?",
+        "zh": "入口会在我的左手边吗？"
+      },
+      {
+        "speaker": "B",
+        "en": "Yes, it's right next to the pharmacy.",
+        "zh": "对，就在药店旁边。"
+      },
+      {
+        "speaker": "A",
+        "en": "Great, thanks for your help!",
+        "zh": "太好了，谢谢你的帮助！"
+      },
+      {
+        "speaker": "B",
+        "en": "No problem. Have a good day!",
+        "zh": "不客气，祝你今天愉快！"
+      }
+    ]
   }
 ]
