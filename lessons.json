@@ -2440,5 +2440,127 @@
         "zh": "不客气，祝你今天愉快！"
       }
     ]
+  },
+  {
+    "day": 24,
+    "date": "2026-12-14",
+    "topic_en": "Making Plans with Friends",
+    "topic_zh": "与朋友约见",
+    "question_en": "How do you usually arrange to meet up with your friends?",
+    "question_zh": "你通常怎样和朋友约见面？",
+    "options": [
+      {
+        "title_en": "Planning Ahead",
+        "title_zh": "提前安排",
+        "answer_en": "I usually check when everyone is free and suggest a time that works for all of us. Once we've settled on a place, I send everyone the details. That way, we don't have to rush around at the last minute.",
+        "answer_zh": "我通常先确认大家什么时候有空，再提议一个大家都方便的时间。地点一确定，我就把详细信息发给大家。这样我们就不用临时手忙脚乱了。",
+        "notes": [
+          {
+            "term": "a time that works for all of us",
+            "explanation_zh": "work for someone 在这里表示对某人来说合适、方便，而不是为某人工作。"
+          },
+          {
+            "term": "settle on",
+            "explanation_zh": "表示经过考虑后选定某事物。Once 引导时间状语从句，表示一旦……就……。"
+          },
+          {
+            "term": "at the last minute",
+            "explanation_zh": "表示在最后一刻、临到关头。"
+          }
+        ]
+      },
+      {
+        "title_en": "Keeping It Casual",
+        "title_zh": "随性约见",
+        "answer_en": "I'm more of a spontaneous person. I tend to text a friend and see if they're up for grabbing a bite. If they're busy, we can always meet up another day.",
+        "answer_zh": "我是比较随性的人。我一般会给朋友发消息，看看对方愿不愿意一起吃点东西。如果对方忙，我们改天再见也行。",
+        "notes": [
+          {
+            "term": "more of a ... person",
+            "explanation_zh": "表示自己更偏向某种类型的人。"
+          },
+          {
+            "term": "be up for doing something",
+            "explanation_zh": "表示愿意或有兴致做某事，for 后接动名词。grab a bite 表示随便吃点东西。"
+          },
+          {
+            "term": "meet up",
+            "explanation_zh": "表示碰面、聚一聚；meet up with someone 表示与某人见面。"
+          }
+        ]
+      },
+      {
+        "title_en": "Being Flexible",
+        "title_zh": "灵活协调",
+        "answer_en": "I try to work around my friends' schedules. If something comes up, I'm happy to push our plans back a little. As long as we get to spend some time together, I don't really mind when or where we meet.",
+        "answer_zh": "我尽量配合朋友们的时间安排。如果临时有事，我也愿意把计划稍微推迟。只要我们能一起待一会儿，我其实不太在意见面的时间和地点。",
+        "notes": [
+          {
+            "term": "work around someone's schedule",
+            "explanation_zh": "表示根据某人的日程灵活调整自己的安排。"
+          },
+          {
+            "term": "something comes up / push back",
+            "explanation_zh": "come up 表示事情突然出现；push back 表示推迟原定时间。"
+          },
+          {
+            "term": "as long as / get to do",
+            "explanation_zh": "as long as 表示只要；get to do 表示有机会做某事。"
+          }
+        ]
+      }
+    ],
+    "dialogue": [
+      {
+        "speaker": "A",
+        "en": "Are you free this Saturday?",
+        "zh": "你这周六有空吗？"
+      },
+      {
+        "speaker": "B",
+        "en": "I should be. What did you have in mind?",
+        "zh": "应该有空。你有什么想法？"
+      },
+      {
+        "speaker": "A",
+        "en": "How about grabbing lunch together?",
+        "zh": "一起吃午饭怎么样？"
+      },
+      {
+        "speaker": "B",
+        "en": "Sounds good! Does noon work for you?",
+        "zh": "好啊！中午十二点你方便吗？"
+      },
+      {
+        "speaker": "A",
+        "en": "Could we make it one instead?",
+        "zh": "我们能改到一点吗？"
+      },
+      {
+        "speaker": "B",
+        "en": "Sure. Where shall we meet?",
+        "zh": "当然。我们在哪儿见？"
+      },
+      {
+        "speaker": "A",
+        "en": "At that little Italian place near the station?",
+        "zh": "就在车站附近那家意大利小餐馆怎么样？"
+      },
+      {
+        "speaker": "B",
+        "en": "Perfect. I'll book a table.",
+        "zh": "太好了。我来订个位子。"
+      },
+      {
+        "speaker": "A",
+        "en": "Great! Let me know if anything changes.",
+        "zh": "好！如果有什么变动就告诉我。"
+      },
+      {
+        "speaker": "B",
+        "en": "Will do. See you Saturday!",
+        "zh": "好的。周六见！"
+      }
+    ]
   }
 ]
