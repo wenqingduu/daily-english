@@ -2562,5 +2562,127 @@
         "zh": "好的。周六见！"
       }
     ]
+  },
+  {
+    "day": 25,
+    "date": "2026-12-15",
+    "topic_en": "Sending Parcels & Visiting the Post Office",
+    "topic_zh": "寄快递与去邮局",
+    "question_en": "What do you usually do when you need to send a parcel?",
+    "question_zh": "需要寄快递时，你通常会怎么做？",
+    "options": [
+      {
+        "title_en": "Keeping It Simple",
+        "title_zh": "简单方便",
+        "answer_en": "I usually pack everything up at home and drop the parcel off at a collection point. I make sure the address is correct before I head out. It's pretty straightforward.",
+        "answer_zh": "我通常在家把东西打包好，然后把包裹送到快递代收点。出门前我会确认地址无误。整个过程挺简单的。",
+        "notes": [
+          {
+            "term": "pack everything up",
+            "explanation_zh": "pack up 表示把东西收拾或打包好，代词作宾语时放在 pack 和 up 之间。"
+          },
+          {
+            "term": "drop the parcel off at",
+            "explanation_zh": "drop off 表示送到并留下某物，at 引出具体地点；off 是短语动词的一部分。"
+          },
+          {
+            "term": "before I head out",
+            "explanation_zh": "head out 表示出门、动身；before 引导时间状语从句。"
+          }
+        ]
+      },
+      {
+        "title_en": "Saving Time",
+        "title_zh": "节省时间",
+        "answer_en": "I'd rather have someone pick it up from my door. I book a pickup online so I don't have to stand in line. Once it's on its way, I can track it on my phone.",
+        "answer_zh": "我更愿意让人上门取件。我在网上预约取件，这样就不用排队了。包裹寄出后，我就可以用手机查看物流。",
+        "notes": [
+          {
+            "term": "have someone pick it up",
+            "explanation_zh": "have + 人 + 动词原形表示让某人做某事；pick up 在这里表示取件。"
+          },
+          {
+            "term": "so I don't have to",
+            "explanation_zh": "so 引出目的或结果；don't have to 表示不必，而不是禁止。"
+          },
+          {
+            "term": "on its way",
+            "explanation_zh": "表示已经在途中；track a parcel 表示追踪包裹物流。"
+          }
+        ]
+      },
+      {
+        "title_en": "Being Extra Careful",
+        "title_zh": "谨慎寄件",
+        "answer_en": "If I'm sending something fragile, I wrap it in bubble wrap and make sure it doesn't move around in the box. I pay a little extra for tracked shipping if it's valuable. I'd rather be safe than sorry.",
+        "answer_zh": "如果寄的是易碎品，我会用气泡膜包好，确保它不会在箱子里晃动。如果东西比较贵重，我会多花一点钱选择可追踪的寄送服务。谨慎一点总比事后后悔好。",
+        "notes": [
+          {
+            "term": "something fragile",
+            "explanation_zh": "形容词修饰 something、anything 等不定代词时通常后置。"
+          },
+          {
+            "term": "wrap it in / pay extra for",
+            "explanation_zh": "wrap A in B 表示用 B 包裹 A；pay extra for 表示为某项服务额外付费。"
+          },
+          {
+            "term": "better safe than sorry / I'd rather be safe than sorry",
+            "explanation_zh": "常见口语表达，意思是宁可谨慎也不要事后后悔；would rather 后接动词原形。"
+          }
+        ]
+      }
+    ],
+    "dialogue": [
+      {
+        "speaker": "A",
+        "en": "Hi, I'd like to send this parcel.",
+        "zh": "你好，我想寄这个包裹。"
+      },
+      {
+        "speaker": "B",
+        "en": "Sure. Where's it going?",
+        "zh": "好的。寄到哪里？"
+      },
+      {
+        "speaker": "A",
+        "en": "It's going to London.",
+        "zh": "寄到伦敦。"
+      },
+      {
+        "speaker": "B",
+        "en": "Is there anything fragile inside?",
+        "zh": "里面有易碎品吗？"
+      },
+      {
+        "speaker": "A",
+        "en": "No, just some clothes.",
+        "zh": "没有，只有一些衣服。"
+      },
+      {
+        "speaker": "B",
+        "en": "Would you like standard or express shipping?",
+        "zh": "您想选择普通寄送还是加急寄送？"
+      },
+      {
+        "speaker": "A",
+        "en": "Standard is fine. How long will it take?",
+        "zh": "普通寄送就好。需要多久？"
+      },
+      {
+        "speaker": "B",
+        "en": "About three to five working days.",
+        "zh": "大约三个到五个工作日。"
+      },
+      {
+        "speaker": "A",
+        "en": "Great. Can I track it online?",
+        "zh": "好的。我能在网上查物流吗？"
+      },
+      {
+        "speaker": "B",
+        "en": "Of course. Here's your tracking number.",
+        "zh": "当然。这是您的物流单号。"
+      }
+    ]
   }
 ]
