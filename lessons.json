@@ -2684,5 +2684,127 @@
         "zh": "当然。这是您的物流单号。"
       }
     ]
+  },
+  {
+    "day": 26,
+    "date": "2026-12-16",
+    "topic_en": "Getting a Haircut",
+    "topic_zh": "理发与发型沟通",
+    "question_en": "What do you usually ask for when you get a haircut?",
+    "question_zh": "去理发时，你通常会提出什么要求？",
+    "options": [
+      {
+        "title_en": "Keeping It Simple",
+        "title_zh": "简单修剪",
+        "answer_en": "I usually ask for a trim. I like to keep the length, so I only want a little taken off the ends. I don't want anything too drastic.",
+        "answer_zh": "我通常只要求稍微修剪一下。我喜欢保留原来的长度，所以只想剪掉一点发尾。我不想有太大的改变。",
+        "notes": [
+          {
+            "term": "ask for a trim",
+            "explanation_zh": "ask for 表示请求获得某物或服务；trim 指小幅修剪。"
+          },
+          {
+            "term": "want a little taken off",
+            "explanation_zh": "want + 宾语 + 过去分词表示希望某物被处理；take off 在这里指剪掉。"
+          },
+          {
+            "term": "anything too drastic",
+            "explanation_zh": "形容词修饰不定代词 anything 时后置；drastic 表示剧烈的、大幅度的。"
+          }
+        ]
+      },
+      {
+        "title_en": "Trying Something New",
+        "title_zh": "尝试新发型",
+        "answer_en": "I sometimes bring in a photo of a hairstyle I like. I ask the stylist whether it would suit me. I'm open to suggestions as long as it's easy to maintain.",
+        "answer_zh": "我有时会带一张喜欢的发型照片。我会问发型师这个发型是否适合我。只要容易打理，我愿意接受建议。",
+        "notes": [
+          {
+            "term": "bring in a photo",
+            "explanation_zh": "bring in 在这里表示把照片带到店里。"
+          },
+          {
+            "term": "whether it would suit me",
+            "explanation_zh": "whether 引导宾语从句，使用陈述语序；suit 表示适合。"
+          },
+          {
+            "term": "be open to suggestions",
+            "explanation_zh": "表示愿意接受建议；as long as 表示只要。"
+          }
+        ]
+      },
+      {
+        "title_en": "Keeping It Practical",
+        "title_zh": "注重实用",
+        "answer_en": "I prefer a hairstyle that doesn't take much time to style in the morning. I usually ask the stylist to thin out my hair a bit. That way, it's easier to manage on busy days.",
+        "answer_zh": "我更喜欢早上不用花太多时间打理的发型。我通常会请发型师把头发稍微打薄一点。这样忙碌的时候也更容易打理。",
+        "notes": [
+          {
+            "term": "a hairstyle that ...",
+            "explanation_zh": "that 引导定语从句，修饰 hairstyle。"
+          },
+          {
+            "term": "ask someone to do",
+            "explanation_zh": "表示请某人做某事；thin out 表示打薄。"
+          },
+          {
+            "term": "that way",
+            "explanation_zh": "表示这样一来；easy to manage 表示容易打理。"
+          }
+        ]
+      }
+    ],
+    "dialogue": [
+      {
+        "speaker": "A",
+        "en": "Hi, I'd like a haircut, please.",
+        "zh": "你好，我想剪个头发。"
+      },
+      {
+        "speaker": "B",
+        "en": "Sure. What are you thinking of?",
+        "zh": "好的，你想剪什么样的发型？"
+      },
+      {
+        "speaker": "A",
+        "en": "Just a trim, please.",
+        "zh": "稍微修剪一下就好。"
+      },
+      {
+        "speaker": "B",
+        "en": "How much would you like off?",
+        "zh": "你想剪掉多少？"
+      },
+      {
+        "speaker": "A",
+        "en": "About two centimeters off the ends.",
+        "zh": "发尾剪掉大约两厘米。"
+      },
+      {
+        "speaker": "B",
+        "en": "Would you like me to thin it out a bit?",
+        "zh": "你想让我稍微打薄一点吗？"
+      },
+      {
+        "speaker": "A",
+        "en": "Yes, please, but I'd like to keep the length.",
+        "zh": "好的，但我想保留头发的长度。"
+      },
+      {
+        "speaker": "B",
+        "en": "No problem. How do you usually style it?",
+        "zh": "没问题。你平时怎么打理头发？"
+      },
+      {
+        "speaker": "A",
+        "en": "I usually just let it air-dry.",
+        "zh": "我通常就让它自然晾干。"
+      },
+      {
+        "speaker": "B",
+        "en": "Got it. I'll keep it simple.",
+        "zh": "明白了，我会剪得简单好打理一些。"
+      }
+    ]
   }
 ]
