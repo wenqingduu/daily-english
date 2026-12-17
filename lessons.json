@@ -2806,5 +2806,127 @@
         "zh": "明白了，我会剪得简单好打理一些。"
       }
     ]
+  },
+  {
+    "day": 27,
+    "date": "2026-12-17",
+    "topic_en": "Buying Train Tickets",
+    "topic_zh": "购买火车票",
+    "question_en": "What do you usually consider when booking a train ticket?",
+    "question_zh": "预订火车票时，你通常会考虑哪些因素？",
+    "options": [
+      {
+        "title_en": "Saving Money",
+        "title_zh": "节省开支",
+        "answer_en": "I try to book in advance to get a better deal. I'm flexible about what time I leave, so I compare a few trains before making a decision. I don't mind traveling off-peak if it saves me money.",
+        "answer_zh": "我尽量提前订票，以获得更优惠的价格。我对出发时间比较灵活，所以会在决定前比较几趟列车。如果能省钱，我不介意在非高峰时段出行。",
+        "notes": [
+          {
+            "term": "book in advance",
+            "explanation_zh": "表示提前预订；get a better deal 表示获得更划算的价格。"
+          },
+          {
+            "term": "be flexible about what time I leave",
+            "explanation_zh": "表示对出发时间不作严格要求；what time I leave 是使用陈述语序的间接疑问从句。"
+          },
+          {
+            "term": "don't mind traveling off-peak",
+            "explanation_zh": "mind 后接动名词；off-peak 表示非高峰时段。"
+          }
+        ]
+      },
+      {
+        "title_en": "Prioritizing Convenience",
+        "title_zh": "优先考虑便利性",
+        "answer_en": "I'd rather take a direct train than change trains along the way. I usually go for a departure time that gives me plenty of time to get to the station. It's worth paying a bit more to avoid rushing.",
+        "answer_zh": "比起中途换乘，我更愿意坐直达列车。我通常会选择一个能让我有充足时间赶到车站的出发时间。为了避免匆忙赶路，多花一点钱也值得。",
+        "notes": [
+          {
+            "term": "would rather do A than do B",
+            "explanation_zh": "表示宁愿做 A 而不愿做 B，两处动词均用原形。"
+          },
+          {
+            "term": "go for",
+            "explanation_zh": "在这里表示选择；plenty of time 表示充足的时间。"
+          },
+          {
+            "term": "be worth doing",
+            "explanation_zh": "表示值得做某事；worth 和 avoid 后面都可以接动名词。"
+          }
+        ]
+      },
+      {
+        "title_en": "Traveling Comfortably",
+        "title_zh": "注重乘坐舒适度",
+        "answer_en": "For longer journeys, I always try to get a window seat. I like being able to look out the window and relax. If the train is likely to be crowded, I make sure to reserve a seat ahead of time.",
+        "answer_zh": "长途旅行时，我总是尽量选靠窗的座位。我喜欢能够看看窗外、放松一下。如果列车可能比较拥挤，我一定会提前预订座位。",
+        "notes": [
+          {
+            "term": "try to get a window seat",
+            "explanation_zh": "try to do 表示尽力做某事；window seat 表示靠窗座位。"
+          },
+          {
+            "term": "like being able to do",
+            "explanation_zh": "like 后接动名词 being；be able to do 表示能够做某事。"
+          },
+          {
+            "term": "be likely to / make sure to",
+            "explanation_zh": "be likely to do 表示很可能做某事；make sure to do 表示确保做某事；ahead of time 表示提前。"
+          }
+        ]
+      }
+    ],
+    "dialogue": [
+      {
+        "speaker": "A",
+        "en": "Hi, I'd like a ticket to Kyoto, please.",
+        "zh": "你好，我想买一张去京都的车票。"
+      },
+      {
+        "speaker": "B",
+        "en": "One-way or round-trip?",
+        "zh": "单程还是往返？"
+      },
+      {
+        "speaker": "A",
+        "en": "One-way, please. When's the next train?",
+        "zh": "单程，谢谢。下一趟车什么时候发车？"
+      },
+      {
+        "speaker": "B",
+        "en": "There's one at ten thirty.",
+        "zh": "十点半有一趟。"
+      },
+      {
+        "speaker": "A",
+        "en": "Do I need to change trains?",
+        "zh": "我需要换乘吗？"
+      },
+      {
+        "speaker": "B",
+        "en": "No, it's a direct train.",
+        "zh": "不用，是直达列车。"
+      },
+      {
+        "speaker": "A",
+        "en": "Could I get a window seat?",
+        "zh": "能给我一个靠窗的座位吗？"
+      },
+      {
+        "speaker": "B",
+        "en": "Of course. That'll be 5,000 yen.",
+        "zh": "当然可以。一共五千日元。"
+      },
+      {
+        "speaker": "A",
+        "en": "Can I pay by card?",
+        "zh": "我可以刷卡吗？"
+      },
+      {
+        "speaker": "B",
+        "en": "Sure. Here's your ticket.",
+        "zh": "可以。这是您的车票。"
+      }
+    ]
   }
 ]
