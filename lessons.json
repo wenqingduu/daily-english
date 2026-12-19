@@ -2928,5 +2928,127 @@
         "zh": "可以。这是您的车票。"
       }
     ]
+  },
+  {
+    "day": 28,
+    "date": "2026-12-19",
+    "topic_en": "Dealing with a Delayed Train",
+    "topic_zh": "应对列车晚点",
+    "question_en": "What do you usually do when your train is delayed?",
+    "question_zh": "火车晚点时，你通常会怎么做？",
+    "options": [
+      {
+        "title_en": "Checking for Updates",
+        "title_zh": "及时了解消息",
+        "answer_en": "I usually check the station app to find out how long the delay is. I keep an eye on the departure board in case anything changes. If I'm meeting someone, I let them know I'll be late.",
+        "answer_zh": "我通常会查看车站的应用程序，了解晚点多久。我会留意发车信息屏，以防情况有变。如果约了人见面，我会告诉对方我会迟到。",
+        "notes": [
+          {
+            "term": "find out how long the delay is",
+            "explanation_zh": "find out 表示查明；how long 引导间接疑问句，使用陈述语序。"
+          },
+          {
+            "term": "keep an eye on",
+            "explanation_zh": "表示留意、持续关注某事物。"
+          },
+          {
+            "term": "let someone know",
+            "explanation_zh": "表示告知某人；let 后接人和动词原形。"
+          }
+        ]
+      },
+      {
+        "title_en": "Looking for Alternatives",
+        "title_zh": "寻找替代方案",
+        "answer_en": "If the delay is going to make me miss my connection, I look for another route. I ask the staff whether I can use my ticket on a different train. I'd rather change my plans than get stuck at the station.",
+        "answer_zh": "如果晚点会让我错过换乘的列车，我就会寻找另一条路线。我会问工作人员能否用原来的票乘坐其他列车。比起困在车站，我更愿意调整计划。",
+        "notes": [
+          {
+            "term": "make me miss my connection",
+            "explanation_zh": "make + 人 + 动词原形表示使某人做某事；miss my connection 表示错过接续班次。"
+          },
+          {
+            "term": "whether I can use my ticket",
+            "explanation_zh": "whether 引导宾语从句，表示是否，使用陈述语序。"
+          },
+          {
+            "term": "would rather do A than do B",
+            "explanation_zh": "表示宁愿做 A 而不愿做 B；get stuck 表示被困住。"
+          }
+        ]
+      },
+      {
+        "title_en": "Making the Most of the Wait",
+        "title_zh": "充分利用等待时间",
+        "answer_en": "There's not much I can do about a delay, so I try to stay calm. I might grab a coffee or catch up on some reading while I wait. As long as I don't miss the train, I'm happy to take it easy.",
+        "answer_zh": "对于晚点，我也没什么办法，所以我尽量保持冷静。等待时，我可能会买杯咖啡，或者补读一些之前没来得及读的内容。只要不错过火车，我就愿意放轻松。",
+        "notes": [
+          {
+            "term": "There's not much I can do about",
+            "explanation_zh": "表示对某件事没有太多办法；I can do 是修饰 much 的定语从句。"
+          },
+          {
+            "term": "catch up on some reading",
+            "explanation_zh": "catch up on 表示补做之前落下的事情；while I wait 表示等待期间。"
+          },
+          {
+            "term": "as long as / take it easy",
+            "explanation_zh": "as long as 表示只要；take it easy 表示放轻松。"
+          }
+        ]
+      }
+    ],
+    "dialogue": [
+      {
+        "speaker": "A",
+        "en": "Excuse me, is the ten o'clock train delayed?",
+        "zh": "不好意思，十点的火车晚点了吗？"
+      },
+      {
+        "speaker": "B",
+        "en": "Yes, it's running about thirty minutes late.",
+        "zh": "是的，大约晚点三十分钟。"
+      },
+      {
+        "speaker": "A",
+        "en": "I'm worried I'll miss my connection.",
+        "zh": "我担心会错过换乘的列车。"
+      },
+      {
+        "speaker": "B",
+        "en": "Where are you heading?",
+        "zh": "您要去哪里？"
+      },
+      {
+        "speaker": "A",
+        "en": "I'm heading to Oxford.",
+        "zh": "我要去牛津。"
+      },
+      {
+        "speaker": "B",
+        "en": "There's another train you can take.",
+        "zh": "您可以乘坐另一趟列车。"
+      },
+      {
+        "speaker": "A",
+        "en": "Can I use the same ticket?",
+        "zh": "我可以用原来的车票吗？"
+      },
+      {
+        "speaker": "B",
+        "en": "Yes, your ticket is valid on that train.",
+        "zh": "可以，您的车票在那趟列车上有效。"
+      },
+      {
+        "speaker": "A",
+        "en": "Great, which platform does it leave from?",
+        "zh": "太好了，它从哪个站台发车？"
+      },
+      {
+        "speaker": "B",
+        "en": "Platform four. Keep an eye on the board.",
+        "zh": "四号站台。请留意信息屏。"
+      }
+    ]
   }
 ]
