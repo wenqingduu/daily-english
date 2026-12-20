@@ -3050,5 +3050,127 @@
         "zh": "四号站台。请留意信息屏。"
       }
     ]
+  },
+  {
+    "day": 29,
+    "date": "2026-12-20",
+    "topic_en": "Dealing with a Problem in Your Apartment",
+    "topic_zh": "处理家中的维修问题",
+    "question_en": "What do you usually do when something stops working at home?",
+    "question_zh": "家里有东西坏了、不能正常使用时，你通常会怎么做？",
+    "options": [
+      {
+        "title_en": "Trying to Fix It Myself",
+        "title_zh": "先尝试自己解决",
+        "answer_en": "I usually start by figuring out what's wrong. If it's something simple, I look up a tutorial and see if I can fix it myself. But I know when to leave it to a professional.",
+        "answer_zh": "我通常先弄清楚哪里出了问题。如果是简单的问题，我会查找教程，看看能不能自己修好。不过我也知道什么时候该交给专业人士处理。",
+        "notes": [
+          {
+            "term": "start by doing",
+            "explanation_zh": "表示先从做某事开始，by 是介词，后接动名词。"
+          },
+          {
+            "term": "figure out what's wrong",
+            "explanation_zh": "figure out 表示弄明白；what's wrong 表示哪里出了问题，此处 what 本身是从句主语。"
+          },
+          {
+            "term": "leave it to a professional",
+            "explanation_zh": "leave something to someone 表示把某件事交给某人处理。"
+          }
+        ]
+      },
+      {
+        "title_en": "Getting Help",
+        "title_zh": "寻求帮助",
+        "answer_en": "If something breaks down, I get in touch with my landlord. I explain what's happening and ask if they can send someone over to take a look. I'd rather get it fixed properly than make things worse.",
+        "answer_zh": "如果有什么东西坏了，我就联系房东。我会说明情况，问对方能不能派人过来看看。比起让情况变得更糟，我更愿意让人把它妥善修好。",
+        "notes": [
+          {
+            "term": "break down / get in touch with",
+            "explanation_zh": "break down 表示机器或设备发生故障；get in touch with 表示联系某人。"
+          },
+          {
+            "term": "send someone over to take a look",
+            "explanation_zh": "send someone over 表示派某人过来；to take a look 是表示目的的不定式。"
+          },
+          {
+            "term": "get it fixed",
+            "explanation_zh": "get + 宾语 + 过去分词表示让某物得到处理，此处指让人把它修好。"
+          }
+        ]
+      },
+      {
+        "title_en": "Finding a Temporary Solution",
+        "title_zh": "寻找临时解决办法",
+        "answer_en": "I try to find a way to get by until the problem is sorted out. For example, if my washing machine stops working, I might use a laundromat nearby. I don't want a small problem to throw off my whole day.",
+        "answer_zh": "我会想办法暂时应付，直到问题解决。比如，如果洗衣机坏了，我可能会去附近的自助洗衣店。我不想让一个小问题打乱一整天的安排。",
+        "notes": [
+          {
+            "term": "get by",
+            "explanation_zh": "表示在条件有限的情况下勉强应付或维持生活。"
+          },
+          {
+            "term": "until the problem is sorted out",
+            "explanation_zh": "until 表示直到；sort out 表示解决问题，此处使用一般现在时的被动语态。"
+          },
+          {
+            "term": "throw off my whole day",
+            "explanation_zh": "throw off 在这里表示打乱原有节奏或安排；whole day 表示一整天。"
+          }
+        ]
+      }
+    ],
+    "dialogue": [
+      {
+        "speaker": "A",
+        "en": "Hi, the heater in my apartment isn't working.",
+        "zh": "你好，我公寓里的暖气不工作了。"
+      },
+      {
+        "speaker": "B",
+        "en": "Oh, when did it stop working?",
+        "zh": "哦，它是什么时候坏的？"
+      },
+      {
+        "speaker": "A",
+        "en": "It stopped working last night.",
+        "zh": "昨晚就坏了。"
+      },
+      {
+        "speaker": "B",
+        "en": "Is there an error message on the display?",
+        "zh": "显示屏上有报错信息吗？"
+      },
+      {
+        "speaker": "A",
+        "en": "No, the screen is completely blank.",
+        "zh": "没有，屏幕完全不亮。"
+      },
+      {
+        "speaker": "B",
+        "en": "I'll arrange for someone to take a look.",
+        "zh": "我会安排人过去看看。"
+      },
+      {
+        "speaker": "A",
+        "en": "Would it be possible to have it fixed today?",
+        "zh": "今天有可能把它修好吗？"
+      },
+      {
+        "speaker": "B",
+        "en": "I'll see if anyone is available this afternoon.",
+        "zh": "我看看今天下午有没有人有空。"
+      },
+      {
+        "speaker": "A",
+        "en": "Thanks. Please let me know when they're coming.",
+        "zh": "谢谢。请告诉我他们什么时候过来。"
+      },
+      {
+        "speaker": "B",
+        "en": "Of course. I'll keep you posted.",
+        "zh": "当然。我会随时告诉你最新进展。"
+      }
+    ]
   }
 ]
