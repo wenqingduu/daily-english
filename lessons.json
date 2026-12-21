@@ -3172,5 +3172,127 @@
         "zh": "当然。我会随时告诉你最新进展。"
       }
     ]
+  },
+  {
+    "day": 30,
+    "date": "2026-12-21",
+    "topic_en": "Borrowing Books at the Library",
+    "topic_zh": "在图书馆借书",
+    "question_en": "What do you usually do when you want to find a good book to read?",
+    "question_zh": "想找一本好书来读时，你通常会怎么做？",
+    "options": [
+      {
+        "title_en": "Browsing the Shelves",
+        "title_zh": "随意逛逛书架",
+        "answer_en": "I like browsing the shelves without anything particular in mind. If a book catches my eye, I read a few pages to see whether it's my kind of thing. Sometimes I end up borrowing something completely unexpected.",
+        "answer_zh": "我喜欢漫无目的地逛逛书架。如果有一本书吸引了我的注意，我会读几页，看看是不是我喜欢的类型。有时我最后会借一本完全没想到会借的书。",
+        "notes": [
+          {
+            "term": "without anything particular in mind",
+            "explanation_zh": "表示心里没有特定目标；have something in mind 表示心里已有某个想法。"
+          },
+          {
+            "term": "catch my eye",
+            "explanation_zh": "表示吸引我的注意；my kind of thing 表示我喜欢的类型。"
+          },
+          {
+            "term": "end up doing",
+            "explanation_zh": "表示最终做了某事，常用于出乎意料的结果，后接动名词。"
+          }
+        ]
+      },
+      {
+        "title_en": "Asking for Recommendations",
+        "title_zh": "寻求推荐",
+        "answer_en": "I usually ask a friend or a librarian for recommendations. I tell them what I've enjoyed reading lately so they can suggest something similar. I'm always on the lookout for books that give me a fresh perspective.",
+        "answer_zh": "我通常会请朋友或图书管理员推荐。我会告诉他们最近喜欢读什么，这样他们就能推荐类似的书。我一直在寻找能给我带来新视角的书。",
+        "notes": [
+          {
+            "term": "ask someone for recommendations",
+            "explanation_zh": "ask someone for something 表示向某人请求某物；recommendation 表示推荐或建议。"
+          },
+          {
+            "term": "what I've enjoyed reading lately",
+            "explanation_zh": "what 引导的从句作 tell 的直接宾语；enjoy 后接动名词，lately 表示最近。"
+          },
+          {
+            "term": "be on the lookout for",
+            "explanation_zh": "表示留心寻找某物；a fresh perspective 表示新的看问题的角度。"
+          }
+        ]
+      },
+      {
+        "title_en": "Planning My Reading",
+        "title_zh": "有计划地阅读",
+        "answer_en": "I keep a list of books I'd like to read and check whether they're available at the library. If a book is already checked out, I put it on hold. That gives me something to look forward to.",
+        "answer_zh": "我会保存一份想读的书单，并查看图书馆是否有这些书可借。如果一本书已经被借走，我就预约它。这样我就有了值得期待的事情。",
+        "notes": [
+          {
+            "term": "check whether they're available",
+            "explanation_zh": "whether 引导宾语从句，表示是否；available 在这里表示可以借阅的。"
+          },
+          {
+            "term": "be checked out / put it on hold",
+            "explanation_zh": "在图书馆语境中，check out 表示借出，put a book on hold 表示预约借阅。"
+          },
+          {
+            "term": "something to look forward to",
+            "explanation_zh": "表示值得期待的事情；look forward to 中的 to 是介词，若后接动词须用动名词。"
+          }
+        ]
+      }
+    ],
+    "dialogue": [
+      {
+        "speaker": "A",
+        "en": "Hi, I'd like to borrow this book.",
+        "zh": "你好，我想借这本书。"
+      },
+      {
+        "speaker": "B",
+        "en": "Sure. Do you have a library card?",
+        "zh": "好的。你有借书证吗？"
+      },
+      {
+        "speaker": "A",
+        "en": "Not yet. Can I sign up for one?",
+        "zh": "还没有。我可以办一张吗？"
+      },
+      {
+        "speaker": "B",
+        "en": "Of course. Could I see your ID?",
+        "zh": "当然可以。我能看一下你的身份证件吗？"
+      },
+      {
+        "speaker": "A",
+        "en": "Here you go. How long can I keep the book?",
+        "zh": "给你。这本书我可以借多久？"
+      },
+      {
+        "speaker": "B",
+        "en": "You can keep it for three weeks.",
+        "zh": "你可以借三个星期。"
+      },
+      {
+        "speaker": "A",
+        "en": "Can I renew it online?",
+        "zh": "我可以在网上续借吗？"
+      },
+      {
+        "speaker": "B",
+        "en": "Yes, unless someone else has reserved it.",
+        "zh": "可以，除非已经有其他人预约了。"
+      },
+      {
+        "speaker": "A",
+        "en": "Great. Is there a late fee?",
+        "zh": "太好了。逾期归还会收费吗？"
+      },
+      {
+        "speaker": "B",
+        "en": "No, but please return it by the due date.",
+        "zh": "不会，不过请在到期日之前或当天归还。"
+      }
+    ]
   }
 ]
