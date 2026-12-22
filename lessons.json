@@ -3294,5 +3294,127 @@
         "zh": "不会，不过请在到期日之前或当天归还。"
       }
     ]
+  },
+  {
+    "day": 31,
+    "date": "2026-12-22",
+    "topic_en": "Splitting the Bill",
+    "topic_zh": "朋友聚餐与分摊账单",
+    "question_en": "How do you usually split the bill when you eat out with friends?",
+    "question_zh": "和朋友出去吃饭时，你通常怎么分摊账单？",
+    "options": [
+      {
+        "title_en": "Keeping It Simple",
+        "title_zh": "简单平摊",
+        "answer_en": "We usually split the bill evenly. It saves us the trouble of working out how much everyone owes. As long as we've ordered roughly the same amount, I think that's fair.",
+        "answer_zh": "我们通常平摊账单。这样就省去了计算每个人该付多少钱的麻烦。只要大家点的东西差不多多，我觉得就很公平。",
+        "notes": [
+          {
+            "term": "split the bill evenly",
+            "explanation_zh": "表示平均分摊账单，evenly 是副词，修饰 split。"
+          },
+          {
+            "term": "save someone the trouble of doing",
+            "explanation_zh": "表示省去某人做某事的麻烦，of 后接动名词。"
+          },
+          {
+            "term": "roughly the same amount",
+            "explanation_zh": "表示大致相同的数量，roughly 意为大约、差不多。"
+          }
+        ]
+      },
+      {
+        "title_en": "Paying Separately",
+        "title_zh": "各付各的",
+        "answer_en": "I prefer to pay for what I've ordered, especially if there's a big difference in price. I don't mind doing a bit of math. That way, nobody feels like they're paying more than they should.",
+        "answer_zh": "我更喜欢为自己点的东西付钱，尤其是在价格差异很大的时候。我不介意稍微算一下账。这样就不会有人觉得自己多付了钱。",
+        "notes": [
+          {
+            "term": "pay for what I've ordered",
+            "explanation_zh": "pay for 表示为某物付费，what I've ordered 整体表示我点的东西。"
+          },
+          {
+            "term": "don't mind doing a bit of math",
+            "explanation_zh": "mind 后接动名词；do a bit of math 表示稍微算一下。"
+          },
+          {
+            "term": "more than they should",
+            "explanation_zh": "表示比应付的更多，should 后省略了前文的 pay。"
+          }
+        ]
+      },
+      {
+        "title_en": "Taking Turns",
+        "title_zh": "轮流请客",
+        "answer_en": "With close friends, we sometimes take turns paying. If I pick up the bill this time, someone else can get it next time. We don't keep track of every little expense.",
+        "answer_zh": "和亲近的朋友一起吃饭时，我们有时会轮流买单。如果这次我请客，下次就可以由其他人买单。我们不会把每一笔小开销都记下来。",
+        "notes": [
+          {
+            "term": "take turns doing",
+            "explanation_zh": "表示轮流做某事，例如 take turns cooking（轮流做饭）。"
+          },
+          {
+            "term": "pick up the bill",
+            "explanation_zh": "表示承担账单、买单；get it 在此处也表示买单。"
+          },
+          {
+            "term": "keep track of",
+            "explanation_zh": "表示持续记录或掌握某事的情况。"
+          }
+        ]
+      }
+    ],
+    "dialogue": [
+      {
+        "speaker": "A",
+        "en": "Shall we ask for the bill?",
+        "zh": "我们叫服务员拿账单吧？"
+      },
+      {
+        "speaker": "B",
+        "en": "Sure. How much is it altogether?",
+        "zh": "好啊。一共多少钱？"
+      },
+      {
+        "speaker": "A",
+        "en": "It's forty dollars.",
+        "zh": "四十美元。"
+      },
+      {
+        "speaker": "B",
+        "en": "Do you want to split it evenly?",
+        "zh": "你想平摊吗？"
+      },
+      {
+        "speaker": "A",
+        "en": "Sounds good. That's twenty each.",
+        "zh": "好啊。每人二十美元。"
+      },
+      {
+        "speaker": "B",
+        "en": "Can we pay separately?",
+        "zh": "我们可以分开付款吗？"
+      },
+      {
+        "speaker": "A",
+        "en": "I'm not sure. I'll ask the server.",
+        "zh": "我不确定。我问问服务员。"
+      },
+      {
+        "speaker": "B",
+        "en": "If not, I can pay for both of us.",
+        "zh": "如果不行，我可以先付我们两个人的。"
+      },
+      {
+        "speaker": "A",
+        "en": "Great, I'll send you my share.",
+        "zh": "好，我会把我那份钱转给你。"
+      },
+      {
+        "speaker": "B",
+        "en": "Perfect. No rush, though.",
+        "zh": "没问题，不过不着急。"
+      }
+    ]
   }
 ]
