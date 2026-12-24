@@ -3416,5 +3416,127 @@
         "zh": "没问题，不过不着急。"
       }
     ]
+  },
+  {
+    "day": 32,
+    "date": "2026-12-24",
+    "topic_en": "Exchanging Gifts",
+    "topic_zh": "交换礼物",
+    "question_en": "How do you choose a gift for someone?",
+    "question_zh": "你通常怎样为别人挑选礼物？",
+    "options": [
+      {
+        "title_en": "Making It Personal",
+        "title_zh": "注重心意",
+        "answer_en": "I try to think about what the person is into. I usually go for something that reminds me of them. It doesn't have to be expensive as long as it comes from the heart.",
+        "answer_zh": "我会想想对方喜欢什么。我通常会选一件让我想到对方的东西。只要是真心挑选的，就不一定要贵。",
+        "notes": [
+          {
+            "term": "be into something",
+            "explanation_zh": "表示对某事物感兴趣，喜欢某事物。"
+          },
+          {
+            "term": "go for / remind someone of",
+            "explanation_zh": "go for 表示选择；remind someone of 表示让某人想起某人或某事。"
+          },
+          {
+            "term": "doesn't have to / as long as",
+            "explanation_zh": "doesn't have to 表示不必，而非禁止；as long as 表示只要。"
+          }
+        ]
+      },
+      {
+        "title_en": "Keeping It Practical",
+        "title_zh": "注重实用",
+        "answer_en": "I'd rather give someone something they can actually use. If I'm not sure what they need, I'll ask them directly. That way, the gift won't end up sitting in a drawer.",
+        "answer_zh": "我更愿意送别人真正用得上的东西。如果不确定他们需要什么，我就直接问。这样礼物就不会最终被闲置在抽屉里。",
+        "notes": [
+          {
+            "term": "would rather do",
+            "explanation_zh": "表示更愿意做某事，rather 后接动词原形。"
+          },
+          {
+            "term": "what they need",
+            "explanation_zh": "间接疑问句使用陈述语序，作 sure 的补足成分。"
+          },
+          {
+            "term": "end up doing",
+            "explanation_zh": "表示最终处于某种状态或做了某事，后接动名词。"
+          }
+        ]
+      },
+      {
+        "title_en": "Giving an Experience",
+        "title_zh": "赠送一次体验",
+        "answer_en": "Sometimes I prefer to treat someone to a nice meal instead of buying them a present. Spending time together means more to me than giving expensive gifts. It's also a great way to make memories.",
+        "answer_zh": "有时我更喜欢请别人吃顿好饭，而不是给他们买礼物。比起送昂贵的礼物，一起度过的时光对我更有意义。这也是留下美好回忆的好方式。",
+        "notes": [
+          {
+            "term": "treat someone to something",
+            "explanation_zh": "表示请某人享用某物或体验某事。"
+          },
+          {
+            "term": "instead of buying",
+            "explanation_zh": "表示而不是买；of 是介词，后接动名词。"
+          },
+          {
+            "term": "mean more to someone than",
+            "explanation_zh": "表示对某人而言比另一件事更有意义；Spending time together 是动名词短语作主语。"
+          }
+        ]
+      }
+    ],
+    "dialogue": [
+      {
+        "speaker": "A",
+        "en": "Hey, I got you a little something.",
+        "zh": "嘿，我给你准备了个小礼物。"
+      },
+      {
+        "speaker": "B",
+        "en": "Oh, you didn't have to!",
+        "zh": "哎呀，你不用这么客气的！"
+      },
+      {
+        "speaker": "A",
+        "en": "Go ahead and open it.",
+        "zh": "快打开看看吧。"
+      },
+      {
+        "speaker": "B",
+        "en": "Wow, I've been wanting one of these!",
+        "zh": "哇，我一直想要一个这样的东西！"
+      },
+      {
+        "speaker": "A",
+        "en": "I thought you might like it.",
+        "zh": "我觉得你可能会喜欢。"
+      },
+      {
+        "speaker": "B",
+        "en": "That's so thoughtful of you.",
+        "zh": "你真贴心。"
+      },
+      {
+        "speaker": "A",
+        "en": "I'm glad you like it.",
+        "zh": "你喜欢就好。"
+      },
+      {
+        "speaker": "B",
+        "en": "Actually, I got something for you, too.",
+        "zh": "其实我也给你准备了礼物。"
+      },
+      {
+        "speaker": "A",
+        "en": "Really? What a lovely surprise!",
+        "zh": "真的吗？太惊喜了！"
+      },
+      {
+        "speaker": "B",
+        "en": "I hope you like it.",
+        "zh": "希望你喜欢。"
+      }
+    ]
   }
 ]
