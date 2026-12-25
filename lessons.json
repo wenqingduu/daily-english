@@ -3660,5 +3660,127 @@
         "zh": "好的，你可以到柜台付款。"
       }
     ]
+  },
+  {
+    "day": 34,
+    "date": "2026-12-26",
+    "topic_en": "Taking Photos While Traveling",
+    "topic_zh": "旅行拍照",
+    "question_en": "What kind of photos do you like to take when you travel?",
+    "question_zh": "旅行时，你喜欢拍什么样的照片？",
+    "options": [
+      {
+        "title_en": "Capturing the Scenery",
+        "title_zh": "记录风景",
+        "answer_en": "I love taking pictures of landscapes, especially around sunset. I try to find a spot with a good view rather than rush from one place to another. Sometimes it's worth waiting for the light to change.",
+        "answer_zh": "我喜欢拍风景，尤其是在日落前后。我会尽量找一个视野好的地方，而不是匆忙地从一个地方赶到另一个地方。有时候，等待光线变化是值得的。",
+        "notes": [
+          {
+            "term": "around sunset",
+            "explanation_zh": "表示日落前后，around 在这里表示大约某个时间。 "
+          },
+          {
+            "term": "rather than rush",
+            "explanation_zh": "表示而不是匆忙赶路，此处与前面的 find 形成并列对比。 "
+          },
+          {
+            "term": "it's worth waiting for",
+            "explanation_zh": "be worth doing 表示值得做某事；wait for 表示等待某人或某事。"
+          }
+        ]
+      },
+      {
+        "title_en": "Keeping Natural Moments",
+        "title_zh": "记录自然瞬间",
+        "answer_en": "I'm more into candid photos than posed ones. I like capturing little moments that might otherwise go unnoticed. Looking back at those pictures brings back a lot of memories.",
+        "answer_zh": "比起摆拍，我更喜欢抓拍。我喜欢记录那些原本可能被忽略的小瞬间。回看这些照片会唤起许多回忆。",
+        "notes": [
+          {
+            "term": "be more into A than B",
+            "explanation_zh": "表示比起 B 更喜欢 A；posed ones 中的 ones 指代 photos。"
+          },
+          {
+            "term": "might otherwise go unnoticed",
+            "explanation_zh": "otherwise 表示如果不是这样；go unnoticed 表示未被注意到。 "
+          },
+          {
+            "term": "bring back memories",
+            "explanation_zh": "表示唤起回忆；Looking back at those pictures 是动名词短语作主语。"
+          }
+        ]
+      },
+      {
+        "title_en": "Enjoying the Moment",
+        "title_zh": "享受当下",
+        "answer_en": "I take a few photos here and there, but I don't want to spend the whole trip behind a camera. Once I've got a few shots I like, I put my phone away. I'd rather enjoy the moment than worry about getting the perfect picture.",
+        "answer_zh": "我会随手拍几张照片，但不想整个旅程都在拍照。一旦拍到了几张喜欢的照片，我就收起手机。比起纠结如何拍出完美的照片，我更愿意享受当下。",
+        "notes": [
+          {
+            "term": "here and there",
+            "explanation_zh": "表示零零散散地、在不同地方。 "
+          },
+          {
+            "term": "once I've got / put my phone away",
+            "explanation_zh": "once 表示一旦；现在完成时强调已经拍到照片；put away 表示收起来。 "
+          },
+          {
+            "term": "worry about getting",
+            "explanation_zh": "worry about 表示为某事担心，about 是介词，后接动名词。"
+          }
+        ]
+      }
+    ],
+    "dialogue": [
+      {
+        "speaker": "A",
+        "en": "Excuse me, could you take a photo of us?",
+        "zh": "不好意思，可以帮我们拍张照片吗？"
+      },
+      {
+        "speaker": "B",
+        "en": "Sure! Do you want the mountains in the background?",
+        "zh": "当然！你们想把山拍进背景里吗？"
+      },
+      {
+        "speaker": "A",
+        "en": "Yes, please. Could you get the whole view in?",
+        "zh": "是的，谢谢。能把整个景色都拍进去吗？"
+      },
+      {
+        "speaker": "B",
+        "en": "Of course. Could you move a little to the left?",
+        "zh": "当然。你们能稍微往左边挪一点吗？"
+      },
+      {
+        "speaker": "A",
+        "en": "Like this?",
+        "zh": "这样吗？"
+      },
+      {
+        "speaker": "B",
+        "en": "Perfect! I'll take a couple of shots.",
+        "zh": "很好！我多拍两张。"
+      },
+      {
+        "speaker": "A",
+        "en": "Thanks! Could I have a look?",
+        "zh": "谢谢！我能看一下吗？"
+      },
+      {
+        "speaker": "B",
+        "en": "Sure. Here you go.",
+        "zh": "当然，给你。"
+      },
+      {
+        "speaker": "A",
+        "en": "These turned out really well!",
+        "zh": "这些照片拍得真好！"
+      },
+      {
+        "speaker": "B",
+        "en": "Glad you like them. Enjoy your trip!",
+        "zh": "很高兴你喜欢。旅途愉快！"
+      }
+    ]
   }
 ]
