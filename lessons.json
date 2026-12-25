@@ -3538,5 +3538,127 @@
         "zh": "希望你喜欢。"
       }
     ]
+  },
+  {
+    "day": 33,
+    "date": "2026-12-25",
+    "topic_en": "Choosing Clothes & Trying Them On",
+    "topic_zh": "挑选衣服与试穿",
+    "question_en": "What do you look for when you shop for clothes?",
+    "question_zh": "买衣服时，你通常看重什么？",
+    "options": [
+      {
+        "title_en": "Comfort Comes First",
+        "title_zh": "舒适优先",
+        "answer_en": "I care more about comfort than looks. I always try things on to see how they fit. If something feels too tight, I won't buy it, no matter how nice it looks.",
+        "answer_zh": "比起外观，我更看重舒适度。我总会试穿，看看是否合身。如果穿起来太紧，不管看起来多好看，我都不会买。",
+        "notes": [
+          {
+            "term": "care more about A than B",
+            "explanation_zh": "表示比起 B 更看重 A。"
+          },
+          {
+            "term": "try things on / how they fit",
+            "explanation_zh": "try on 表示试穿；fit 表示尺寸合适，how they fit 使用陈述语序。"
+          },
+          {
+            "term": "no matter how + 形容词",
+            "explanation_zh": "表示无论多么……，引导让步状语从句。"
+          }
+        ]
+      },
+      {
+        "title_en": "Easy to Match",
+        "title_zh": "注重搭配",
+        "answer_en": "I tend to go for simple clothes that go with what I already own. There's no point in buying something if I have nothing to wear it with. Neutral colors are usually a safe bet.",
+        "answer_zh": "我倾向于选择能和已有衣服搭配的简约款。如果没有衣服能和它搭配，买它就没什么意义。中性色通常是不容易出错的选择。",
+        "notes": [
+          {
+            "term": "go with what I already own",
+            "explanation_zh": "go with 表示与……搭配；what I already own 表示我已经拥有的东西。"
+          },
+          {
+            "term": "There's no point in doing",
+            "explanation_zh": "表示做某事没有意义，in 后接动名词。"
+          },
+          {
+            "term": "a safe bet",
+            "explanation_zh": "口语中指稳妥、不容易出错的选择。"
+          }
+        ]
+      },
+      {
+        "title_en": "Getting Good Value",
+        "title_zh": "注重性价比",
+        "answer_en": "I'm willing to spend a little more on something that will last. Before buying anything, I check the fabric and think about how often I'll wear it. I'd rather buy one good jacket than three cheap ones.",
+        "answer_zh": "如果一件衣服能穿很久，我愿意多花一点钱。买之前，我会看看面料，并考虑自己会多频繁地穿它。比起买三件便宜的夹克，我宁愿买一件质量好的。",
+        "notes": [
+          {
+            "term": "be willing to do",
+            "explanation_zh": "表示愿意做某事，后接不定式。"
+          },
+          {
+            "term": "spend money on something",
+            "explanation_zh": "表示在某物上花钱；last 在这里作动词，表示耐用、持续。"
+          },
+          {
+            "term": "would rather buy A than B / ones",
+            "explanation_zh": "表示宁愿买 A 而不是 B；ones 指代前文复数可数名词 jackets，避免重复。"
+          }
+        ]
+      }
+    ],
+    "dialogue": [
+      {
+        "speaker": "A",
+        "en": "Excuse me, does this come in a smaller size?",
+        "zh": "不好意思，这件有小一点的尺码吗？"
+      },
+      {
+        "speaker": "B",
+        "en": "Yes, let me check for you.",
+        "zh": "有的，我帮你查一下。"
+      },
+      {
+        "speaker": "A",
+        "en": "Thanks. Can I try it on?",
+        "zh": "谢谢。我可以试穿吗？"
+      },
+      {
+        "speaker": "B",
+        "en": "Of course. The fitting rooms are over there.",
+        "zh": "当然。试衣间在那边。"
+      },
+      {
+        "speaker": "A",
+        "en": "It fits well, but I'm not sure about the color.",
+        "zh": "挺合身的，不过我不太确定这个颜色。"
+      },
+      {
+        "speaker": "B",
+        "en": "Would you like to try it in black?",
+        "zh": "你想试试黑色的吗？"
+      },
+      {
+        "speaker": "A",
+        "en": "Yes, please. Is it on sale, too?",
+        "zh": "好的，谢谢。黑色的也打折吗？"
+      },
+      {
+        "speaker": "B",
+        "en": "Yes, it's twenty percent off.",
+        "zh": "是的，打八折。"
+      },
+      {
+        "speaker": "A",
+        "en": "Great, I'll take it.",
+        "zh": "太好了，我就买这件。"
+      },
+      {
+        "speaker": "B",
+        "en": "Perfect. You can pay at the counter.",
+        "zh": "好的，你可以到柜台付款。"
+      }
+    ]
   }
 ]
